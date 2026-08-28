@@ -15,6 +15,15 @@
 
 
 		<style type="text/css">
+		    .reveal h1,
+		    .reveal h2,
+		    .reveal h3,
+		    .reveal h4,
+		    .reveal h5,
+		    .reveal h6 {
+		        text-transform: none !important;
+		    }
+
 		    ul {
               margin: 0;
             }
@@ -69,8 +78,7 @@
 	            width: 0;
 	            position: absolute;
 	            pointer-events: none;
-            }
-
+			}
             .sms-convo.sms-convo-nurse:after {
 	            border-color: rgba(250, 250, 250, 0);
 	            border-right-color: #fafafa;
@@ -202,6 +210,18 @@
 				font-size:70%;
 			}
 
+
+			section.tiled-roadmap div.roadmap-tile.roadmap-tile-selected {
+				color:black;
+				background-color: #fff;
+			}
+			section.tiled-roadmap div.roadmap-tile{
+				padding-bottom:0.5em;
+				border-bottom-left-radius:4px;
+				border-bottom-right-radius:4px;
+			}
+
+
 		</style>
 	</head>
 	<body>
@@ -209,13 +229,16 @@
 			<div class="slides">
 
 				<section data-background-color="#000" data-background-image="ermap-pictures/geo-background-6.png">
-					<h3>Integrating Technical, Social, and Environmental factors in Conservation Technology</h3>
+					Closing the Loop:
+					<h3>Human Factors in Conservation Technology</h3>
 					
 					<small>Matt Ziegler &nbsp;&nbsp;&bull;&nbsp;&nbsp; August 28 2026</small>
 
-					<div style="vertical-align:middle;margin-top:1em">
-						<img style="width:30%; height:auto; vertical-align:middle; margin-right:2em;background-color:rgba(0,0,0,0)" src="img/ocean-nexus-logo-long.png">
-						<img style="width:25%; height:auto; vertical-align:middle;background-color:rgba(0,0,0,0)" src="img/allenschool-logo.png">
+					<div style="vertical-align:middle;margin-top:1.5em;margin-bottom:0em">
+						<img style="width:30%; height:auto; vertical-align:middle;background-color:rgba(0,0,0,0)" src="img/allenschool-logo.png">
+						<img style="width:25%; height:auto; vertical-align:middle; margin-left:1em;background-color:rgba(0,0,0,0)" src="img/ocean-nexus-logo-long.png">
+						<img style="width:10%; height:auto; vertical-align:middle; margin-left:1em;background-color:rgba(0,0,0,0)" src="img/manu-logo-white.png">
+
 					</div>
 					
 				</section>
@@ -231,7 +254,7 @@
 				<section data-background-image="img/slide-backgrounds/baboons.jpg" data-background-color="#000" data-background-opacity="1"></section>
 
 				
-				<section data-background-color="#0d2142">
+				<section data-background-color="#111">
 
 					<!-- <img src="img/conservationisourgovernmentnow.webp" style="width:20%;height:auto;display:inline-block"> -->
 					<!-- <img src="img/conservation-projects-failure-table.png" style="width:75%;height:auto;display:inline-block"> -->
@@ -263,14 +286,14 @@
 						} */
 						table#catalano-results-summary tr.ca-hilight.current-fragment td {
 							background-color:white;
-							color: #0d2142;
+							color: #111;
 							border-color:white;
 						}
 						table#catalano-results-summary tr.ca-hilight.current-fragment td:nth-last-child(1),
 						table#catalano-results-summary tr.ca-hilight.current-fragment td:nth-last-child(2)
 						 {
 							background-color:white;
-							color: #0d2142a3;
+							color: #111;
 							border-color:white;
 						}
 
@@ -282,7 +305,7 @@
 
 						table#catalano-results-summary tr.ca-hilight.current-fragment td.primary-theme {
 							color:white;
-							background-color: #0d2142;
+							background-color: #111;
 							border-color:white;
 						}
 					</style>
@@ -405,43 +428,115 @@
 				</section> -->
 
 
+				<section data-background-color="#323232" class="tiled-roadmap">
+					<small>My work:</small>
+					<h4>Integrating Technical, Environmental, and Human Factors</h4><br>
 
 
+					<div style="width:20%;display:inline-block;margin-right:1.2em" class="roadmap-tile">
+						<div style="background-size:cover;background-image:url('img/project-thumbs/antmaps.png');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:left center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/project-thumbs/antmaps.png" style="width:100%;height:auto"> -->
+						<small>Tech product development</small>
+					</div>
+
+					<div style="width:20%;display:inline-block;margin-right:1.2em" class="roadmap-tile">
+						<div style="background-size:250%;background-image:url('img/ussd-jiko-wide-toppadded.jpg');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:bottom center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/ussd-jiko-wide-toppadded.jpg" style="width:100%;height:auto"> -->
+						<small>PhD: Human factors research</small>
+					</div>
+
+					<div style="width:20%;display:inline-block" class="roadmap-tile">
+						<div style="background-size:cover;background-image:url('img/oceannexus-tiles.webp');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:left center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/oceannexus-tiles.webp" style="width:100%;height:auto"> -->
+						<small>Postdoc: Marine policy</small>
+					</div>
+
+					<div style="width:20%;display:inline-block;margin-left:1.2em" class="roadmap-tile">
+						<div style="background-size:cover;background-image:url('img/manu-mothbox/restorationNewer-newSolar.jpg');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:left center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/manu-mothbox/restorationNewer-newSolar.jpg" style="width:100%;height:auto"> -->
+						<small>Recent: Insect monitoring</small>
+					</div>
+
+					<aside class="notes">
+						
+
+					</aside>
+
+				</section>
+
+				<section data-background-color="#323232" class="tiled-roadmap">
+					<small>My work:</small>
+					<h4>Integrating Technical, Environmental, and Human Factors</h4><br>
 
 
-				<section>
-					How did I get here?
+					<div style="width:20%;display:inline-block;margin-right:1.2em" class="roadmap-tile roadmap-tile-selected">
+						<div style="background-size:cover;background-image:url('img/project-thumbs/antmaps.png');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:left center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/project-thumbs/antmaps.png" style="width:100%;height:auto"> -->
+						<small>Tech product development</small>
+					</div>
+
+					<div style="width:20%;display:inline-block;margin-right:1.2em" class="roadmap-tile">
+						<div style="background-size:250%;background-image:url('img/ussd-jiko-wide-toppadded.jpg');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:bottom center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/ussd-jiko-wide-toppadded.jpg" style="width:100%;height:auto"> -->
+						<small>PhD: Human factors research</small>
+					</div>
+
+					<div style="width:20%;display:inline-block" class="roadmap-tile">
+						<div style="background-size:cover;background-image:url('img/oceannexus-tiles.webp');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:left center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/oceannexus-tiles.webp" style="width:100%;height:auto"> -->
+						<small>Postdoc: Marine policy</small>
+					</div>
+
+					<div style="width:20%;display:inline-block;margin-left:1.2em" class="roadmap-tile">
+						<div style="background-size:cover;background-image:url('img/manu-mothbox/restorationNewer-newSolar.jpg');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:left center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/manu-mothbox/restorationNewer-newSolar.jpg" style="width:100%;height:auto"> -->
+						<small>Recent: Insect monitoring</small>
+					</div>
+
+					<aside class="notes">
+						
+
+					</aside>
+
+				</section>
+
+			
+
+
+				<!---- Early career -------------------------------------------------------------------------->
+<section>
+				How did I get here?
 
 
 					<div style="font-size:60%;margin-top:1em">
-						<div style="display:inline-block; width:25%; vertical-align:middle; background-color:#e4e4ec" class="process-bubble" data-fragment-index="1">
+						<div style="display:inline-block; width:25%; vertical-align:middle; background-color:#e4e4ec" class="process-bubble fragment" data-fragment-index="1">
 							Scientific computing / bioinformatics
 						</div>
-						<div style="display:inline-block; width:5%; vertical-align:middle; font-size:150%; color:black" class="" data-fragment-index="2">
+						<div style="display:inline-block; width:5%; vertical-align:middle; font-size:150%; color:black" class="fragment" data-fragment-index="2">
 							&rarr;
 						</div>
-						<div style="display:inline-block; width:25%; vertical-align:middle; background-color:#e4e4ec" class="process-bubble " data-fragment-index="2">
+						<div style="display:inline-block; width:25%; vertical-align:middle; background-color:#e4e4ec" class="process-bubble fragment" data-fragment-index="2">
 							Software product development
 						</div>
-						<div style="display:inline-block; width:5%; vertical-align:middle; font-size:150%; color:black" class="" data-fragment-index="2">
+						<div style="display:inline-block; width:5%; vertical-align:middle; font-size:150%; color:black" class="fragment" data-fragment-index="3">
 							&rarr;
 						</div>
-						<div style="display:inline-block; width:25%; vertical-align:middle; background-color:#e4e4ec" class="process-bubble " data-fragment-index="2">
-							UX / HCI<br>Research
+						<div style="display:inline-block; width:25%; vertical-align:middle; background-color:#e4e4ec" class="process-bubble fragment" data-fragment-index="3">
+							ICT4D / development sector
 						</div>
 						
 					</div>
 
 					<div style="margin-top:1.5em">
-						<div style="width:30%; display:inline-block; text-align:center;font-size:50%;color:rgba(0,0,0,0.8);padding-bottom:20px"><div style="background-size:contain;background-image:url('img/project-thumbs/chromatin.png');width:100%;height:140px;background-repeat:no-repeat;background-position:center"></div>ML in Stem Cell Research</div>
-						<div style="width:30%; display:inline-block; text-align:center;font-size:50%;color:rgba(0,0,0,0.8);padding-bottom:20px"><div style="background-size:contain;background-image:url('img/project-thumbs/antmaps.png');width:100%;height:140px;background-repeat:no-repeat;background-position:center"></div>AntMaps.org</div>
-						<div style="width:30%; display:inline-block; text-align:center;font-size:50%;color:rgba(0,0,0,0.8);padding-bottom:20px"><div style="background-size:cover;background-image:url('img/project-thumbs/monkeys.png');width:80%;height:140px;background-position:center;margin-left:auto;margin-right:auto"></div>Wild Capuchin Foundation</div>
+						<div style="width:30%; display:inline-block; text-align:center;font-size:50%;color:rgba(0,0,0,0.8);padding-bottom:20px" class="fragment" data-fragment-index="1"><div style="background-size:contain;background-image:url('img/project-thumbs/chromatin.png');width:100%;height:140px;background-repeat:no-repeat;background-position:center"></div>Stem Cell Research</div>
+						<div style="width:30%; display:inline-block; text-align:center;font-size:50%;color:rgba(0,0,0,0.8);padding-bottom:20px" class="fragment" data-fragment-index="2"><div style="background-size:contain;background-image:url('img/project-thumbs/antmaps.png');width:100%;height:140px;background-repeat:no-repeat;background-position:center"></div>AntMaps.org</div>
+						<div style="width:30%; display:inline-block; text-align:center;font-size:50%;color:rgba(0,0,0,0.8);padding-bottom:20px" class="fragment" data-fragment-index="3"><div style="background-size:cover;background-image:url('img/project-thumbs/loop-prototypes.png');width:100%;height:140px;background-repeat:no-repeat;background-position:center"></div>Digital Green</div>
 					</div>
 
 					<div>
-						<div style="width:30%; display:inline-block; text-align:center;font-size:50%;color:rgba(0,0,0,0.8);padding-bottom:20px"><div style="background-size:cover;background-image:url('img/project-thumbs/lakebase-map.png');width:100%;height:140px;"></div>Global Lake Ecological Observatory Network</div>
-						<div style="width:30%; display:inline-block; text-align:center;font-size:50%;color:rgba(0,0,0,0.8);padding-bottom:20px"><div style="background-size:cover;background-image:url('img/project-thumbs/MetaSRA.png');width:80%;height:140px;margin-left:auto;margin-right:auto"></div>MetaSRA</div>
-						<div style="width:30%; display:inline-block; text-align:center;font-size:50%;color:rgba(0,0,0,0.8);padding-bottom:20px"><div style="background-size:cover;background-image:url('img/project-thumbs/loop-prototypes.png');width:100%;height:140px;background-repeat:no-repeat;background-position:center"></div>Digital Green</div>
+						<div style="width:30%; display:inline-block; text-align:center;font-size:50%;color:rgba(0,0,0,0.8);padding-bottom:20px" class="fragment" data-fragment-index="1"><div style="background-size:cover;background-image:url('img/project-thumbs/lakebase-map.png');width:100%;height:140px;"></div>Global Lake Ecological Observatory Network</div>
+						<div style="width:30%; display:inline-block; text-align:center;font-size:50%;color:rgba(0,0,0,0.8);padding-bottom:20px" class="fragment" data-fragment-index="2"><div style="background-size:cover;background-image:url('img/project-thumbs/MetaSRA.png');width:80%;height:140px;margin-left:auto;margin-right:auto"></div>MetaSRA</div>
+						<div style="width:30%; display:inline-block; text-align:center;font-size:50%;color:rgba(0,0,0,0.8);padding-bottom:20px" class="fragment" data-fragment-index="3"><div style="background-size:cover;background-image:url('img/project-thumbs/menstrupedia-group.jpg');width:80%;height:140px;background-position:center;margin-left:auto;margin-right:auto"></div>Menstrupedia</div>
 					</div>
 
 					<!-- Bioinformatics / modeling / SVMs ->
@@ -456,189 +551,1055 @@
 					UX / HCI research
 						(menstrupedia) -->
 						
+					<aside class="notes">
+						Taken on a deployment focus!
+					</aside>
 
 				</section>
 
-				
 
-				
-				<section data-background-color="#071428">
+				<!-- <section>Deployment focused</section> -->
 
-					<!-- <img src="img/conservationisourgovernmentnow.webp" style="width:20%;height:auto;display:inline-block"> -->
-					<!-- <img src="img/conservation-projects-failure-table.png" style="width:75%;height:auto;display:inline-block"> -->
-
-					<h3 style="margin-top:0em">Human Factors in Conservation Failures</h3>
-
-					<style>
-						table#catalano-results-summary {
-							border-bottom:solid 1px white;
-							margin-top:3em;
-							margin-bottom:2em;
-						}
-
-						table#catalano-results-summary span.h {
-							color: rgba(255,255,255,0.5);
-							display:none;
-						}
-
-						table#catalano-results-summary tr.fragment {
-							opacity:1 !important;
-							visibility: visible !important;
-						}
-
-						/* tr.ca-hilight {
-							background-color:white;
-							color: #0d2142;
-							border-color:white;
-						} */
-						table#catalano-results-summary tr.ca-hilight.current-fragment td {
-							background-color:white;
-							color: #071428;
-							border-color:white;
-						}
-						table#catalano-results-summary tr.ca-hilight.current-fragment td:nth-last-child(1),
-						table#catalano-results-summary tr.ca-hilight.current-fragment td:nth-last-child(2)
-						 {
-							background-color:white;
-							color: #071428a3;
-							border-color:white;
-						}
-
-						table#catalano-results-summary tr td:nth-last-child(1),
-						table#catalano-results-summary tr td:nth-last-child(2) {
-							color: rgba(255,255,255,0.5);
-							border-color:#fff;
-						}
-
-						table#catalano-results-summary tr.ca-hilight.current-fragment td.primary-theme {
-							color:white;
-							background-color: #071428;
-							border-color:white;
-						}
-					</style>
+				<!---------Ol Pejeta Stuff-------------------------------------------------------------------->
 
 
+				<section data-background-color="#323232" class="tiled-roadmap">
+					<small>My work:</small>
+					<h4>Integrating Technical, Environmental, and Human Factors</h4><br>
 
-					
 
+					<div style="width:20%;display:inline-block;margin-right:1.2em" class="roadmap-tile">
+						<div style="background-size:cover;background-image:url('img/project-thumbs/antmaps.png');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:left center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/project-thumbs/antmaps.png" style="width:100%;height:auto"> -->
+						<small>Tech product development</small>
+					</div>
 
+					<div style="width:20%;display:inline-block;margin-right:1.2em" class="roadmap-tile roadmap-tile-selected">
+						<div style="background-size:250%;background-image:url('img/ussd-jiko-wide-toppadded.jpg');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:bottom center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/ussd-jiko-wide-toppadded.jpg" style="width:100%;height:auto"> -->
+						<small>PhD: Human factors research</small>
+					</div>
 
-					<table class="fragment" data-fragment-index="0" id="catalano-results-summary" style="font-size:40%">
-						<tr><td colspan="4" style="text-align:center; color:rgba(255,255,255,1)">Meta-Analysis of Published Conservation Project Failures</td></tr>
-						<tr>
-							<th>Primary theme</th>
-							<th>Secondary theme</th>
-							<th>Code frequency</th>
-							<th>Num. articles</th>
-						</tr>
-						<tr class="fragment custom ca-hilight" data-fragment-index="1">
-							<td rowspan="3" class="primary-theme">1. People <span class="h">(55)</span></td>
-							<td>a. Relationships between stakeholders <span class="h">(e.g. conflict, too many competing interests)</span></td>
-							<td>210</td>
-							<td>38</td>
-						</tr>
-						<tr class="fragment custom ca-hilight" data-fragment-index="2">
-							<td>b. Past experiences <span class="h">(e.g. failure of local leaders, failure to learn from past experiences, negative past experience with conservation initiatives)</span></td>
-							<td>167</td>
-							<td>38</td>
-						</tr>
-						<tr>
-							<td>c. Psychological reactions <span class="h">(e.g. fear, blame, motivation, risk aversion, trust)</span></td>
-							<td>164</td>
-							<td>36</td>
-						</tr>
-						<tr class="fragment custom ca-hilight" data-fragment-index="3">
-							<td rowspan="4" class="primary-theme">2. Action <span class="h">(47)</span></td>
-							<td>a. Management problems <span class="h">(e.g. lack of enforcement, inadequate management, failure of project to outlast external involvement)</span></td>
-							<td>105</td>
-							<td>30</td>
-						</tr>
-						<tr class="fragment custom ca-hilight" data-fragment-index="3">
-							<td>b. Implementation problems <span class="h">(e.g. putting plans, strategies, and implementation tools in place)</span></td>
-							<td>86</td>
-							<td>34</td>
-						</tr>
-						<tr class="fragment custom ca-hilight" data-fragment-index="3">
-							<td>c. Lack of capacity</td>
-							<td>32</td>
-							<td>15</td>
-						</tr>
-						<tr>
-							<td>d. Avoid difficult decisions or courses of action</td>
-							<td>18</td>
-							<td>8</td>
-						</tr>
-						<tr class="fragment custom ca-hilight" data-fragment-index="4">
-							<td rowspan="3" class="primary-theme">3. Information <span class="h">(37)</span></td>
-							<td>a. Communication failures <span class="h">(e.g. failure to communicate with local people, manage expectations, seek information)</span></td>
-							<td>67</td>
-							<td>29</td>
-						</tr>
-						<tr>
-							<td>b. Lack of feedback or reflection</td>
-							<td>47</td>
-							<td>16</td>
-						</tr>
-						<tr>
-							<td>c. Data collection problems</td>
-							<td>15</td>
-							<td>6</td>
-						</tr>
-						<tr>
-							<td rowspan="3" class="primary-theme">4. Funding <span class="h">(34)</span></td>
-							<td>a. Lack of funding <span class="h">(e.g. for management, implementation, or to sustain project over longer term)</span></td>
-							<td>70</td>
-							<td>30</td>
-						</tr>
-						<tr>
-							<td>b. Funding misallocation or mismanagement <span class="h">(e.g. corruption, delays)</span></td>
-							<td>16</td>
-							<td>10</td>
-						</tr>
-						<tr>
-							<td>c. Donor conflicts</td>
-							<td>11</td>
-							<td>6</td>
-						</tr>
-						<tr class="fragment custom ca-hilight" data-fragment-index="5">
-							<td rowspan="2" class="primary-theme">5. Economic and political <span class="h">(28)</span></td>
-							<td>a. Overriding imperative for production <span class="h">(e.g. no incentive for conservation, economic development trumps conservation) and alternative income problems</span></td>
-							<td>60</td>
-							<td>22</td>
-						</tr>
-						<tr class="fragment custom ca-hilight" data-fragment-index="5">
-							<td>b. Lack of political support<span class="h">, shifting political conditions, or government policies counter to conservation aims</span></td>
-							<td>51</td>
-							<td>17</td>
-						</tr>
-					</table>
-					<small style="font-size:30%; opacity:0.5" class="fragment" data-fragment-index="0">Adapted from: Allison S. Catalano, Joss Lyons-White, Morena M. Mills, Andrew T. Knight,
-						<b>Learning from published project failures in conservation,</b>
-						Biological Conservation,
-						2019.
-					</small><br><br>
-					<!-- <small>Conservation projects fail for social, political, economic, cultural reasons</small> -->
+					<div style="width:20%;display:inline-block" class="roadmap-tile">
+						<div style="background-size:cover;background-image:url('img/oceannexus-tiles.webp');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:left center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/oceannexus-tiles.webp" style="width:100%;height:auto"> -->
+						<small>Postdoc: Marine policy</small>
+					</div>
+
+					<div style="width:20%;display:inline-block;margin-left:1.2em" class="roadmap-tile">
+						<div style="background-size:cover;background-image:url('img/manu-mothbox/restorationNewer-newSolar.jpg');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:left center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/manu-mothbox/restorationNewer-newSolar.jpg" style="width:100%;height:auto"> -->
+						<small>Recent: Insect monitoring</small>
+					</div>
 
 					<aside class="notes">
+						Taken on a deployment focus!
 
-						First: <b>relationships between stakeholders.</b> conflict, too many competing interests<br><br>
-
-						Unfortunately a lot of projects fail because of really damaged relationships stemming from really bad past experiences with conservation<br><br>
-						
-						<!--past conservation experiences, like broken promises; among stakeholders or affected communities where there is no trust at all, or active antagonism.<br><br>-->
-
-						They hilighted a set of implementation problems, like inadequait management or lack of capacity,<br><br>
-
-						<b>Communication failures</b> between stakeholders, failures to engage local people, bad expectation management<br><br>
-
-						And broader economic and political reasons, like incentive mismatches, alternative livelihood problems, or shifting political conditions.
 					</aside>
+
+				</section>
+
+				
+
+
+				<section data-background-image="img/slide-backgrounds/rhinos.jpg" data-background-color="#000" data-background-opacity="1"></section>
+
+				<section style="color:black" data-background-image="img/slide-backgrounds/rhinos.jpg" data-background-color="#000" data-background-opacity="0.3">
+					<img src="img/conflict-headline-big-1.png">
+					<img src="img/conflict-headline-big-2.png">
+					<img src="img/conflict-headline-big-3.png">
+				</section>	
+
+				<section data-background-color="#888" data-background-image="img/community-mosaic.png" data-backgroun-size="cover"></section>
+
+				<section data-background-color="white" data-background-transition="slide" style="color:black">
+					<h3 style="color:black">Communication</h3>
+					<img class="stretch" style="border:0" src="img/community-map.png">
+					<ul class="dashed">
+						<li>35,000 people within 5km</li>
+						<li>Travel is difficult</li>
+						<li>Communication is hard</li>
+					</ul>
+				</section>
+
+				<section data-background-color="#888" data-background-image="img/workshop.jpeg">
+
+						<div style="color:white;background:rgba(0,0,0,0.7);padding:20px 100px; display:inline-block; border-radius:10px;" class="fragment" data-fragment-index="1">
+							<h4 style="color:white">Can basic phone services...</h4>
+							<ul style="list-style-type: none !important;">
+								<li>...improve service delivery?</li>
+
+								<li>...build relationships?</li>
+
+							</ul>
+
+							<br>
+							<div class="fragment" data-fragment-index="2">
+								<hr color="white">
+								<ul class="dashed">
+									<li>Feedback</li>
+									<li>Credible information</li>
+									<li>Improving reach</li>
+									<li>Accountability</li>
+								</ul>
+							</div>
+							
+
+							<!--<small class="fragment">Collect&nbsp;feedback &bull;&nbsp;Authoritative&nbsp;information&nbsp;source &bull;&nbsp;Improve&nbsp;reach &bull;&nbsp;Accountability</small>-->
+						</div>
+
+				</section>
+
+				<section data-background-image="img/slide-backgrounds/chuma1.jpg" data-background-opacity="0.3"
+				data-background-color="#f9f9f9" style="color:black; font-size:80%">
+
+						<h3>Communication Nuances</h3>
+						<!--I get calls from communities every day, every night, even on weekends-->
+						<!--Extremely resource intensive<br><br>-->
+						<ul class="dashed">
+
+							<li class="fragment">
+								Extremely resource intensive
+								<blockquote class="" style="background:rgba(250, 250, 250, 0.8); font-size:70%; width:90%">
+									&ldquo;People call us asking the same questions over and over again. We answer a thousand calls about the simplest thing.&ldquo;
+									<div style="text-align: right;">&mdash; Staff</div>
+								</blockquote>
+							</li>
+						
+							<li class="fragment">
+								Relationship building
+								<blockquote style="background:rgba(250, 250, 250, 0.8); font-size:70%; width:90%">
+									&ldquo;If people don’t see us regularly, they'll think we have abandoned them. People need to see that we're concerned with their welfare, not that we just come when we want something.&rdquo;
+									<div style="text-align: right;">&mdash; Staff</div>
+								</blockquote>
+							</li>
+
+
+							<li class="fragment">
+								Expectation management
+								<blockquote style="background:rgba(250, 250, 250, 0.8); font-size:70%; width:90%">
+									&ldquo;You have to be so so careful about managing expectations.
+									You say something, people understand the wrong thing, and expect something else. You can get really screwed up.
+									&rdquo;
+									<div style="text-align: right;">&mdash; Staff</div>
+								</blockquote>
+							</li>
+
+							
+
+						</ul>
+				</section>
+
+				
+
+				<section data-background-color="#ECE5DD" style="color:black">
+					<h5 style="color:black; margin-bottom:10px">Pilot: SMS hotline</h5>
+
+					<small>Selected example messages</small>
+
+					<blockquote class="sms-convo sms-convo-patient" style="margin-top:0px">
+						Dear ol pejeta consaverncy am a community member but ai whant inform you if it is an any varncy just inform ifen a fance ripear and security patrol thanks
+					</blockquote>
+					<blockquote class="sms-convo sms-convo-patient">
+						10 Erephants ware patroling kijabe thd whole night pls.
+					</blockquote>
+					 <blockquote class="sms-convo sms-convo-patient">
+						Goodafternoon am a resindent of [redacted] and am borthed by a sheep diseases that afect lamps coursing small woulds aroud  mouth.
+					</blockquote>
+					<blockquote class="sms-convo sms-convo-patient">
+						My Name is [redacted] am farming nearest to u here on the river whow can u helpers from these monkey theru inaharimbu everything in the shamba
+					</blockquote>
+					<blockquote class="sms-convo sms-convo-patient">
+						Am a guardian from [redacted] and my sister achieved 332 marks how can I get a scholarship form?
+					</blockquote>
+
+				</section>
+				
+				
+										
+					
+
+				<section data-background-video="img/ussd-2.m4v" data-background-size="contain" data-background-video-muted="true" data-background-color="black">
+				</section>
+
+				<section>
+					<h3 style="color:black">Ol Pejeta Community USSD</h3>
+					<img class="stretch" style="box-shadow:none" src="img/concept.jpg">
+				</section>
+
+				<section data-background-image="img/ussd-jiko-wide-toppadded.jpg">
+					<!-- <div><small>Project 1:</small></div> -->
+					
+					<div style="font-size:60%;margin-top:1em;margin-bottom:1em">&#9733; Best paper at ACM COMPASS 2020 &#9733;</div>
+
+					<div style="font-size:75%; ">Can Phones Build Relationships? A Case Study of a Kenyan Wildlife Conservancy’s Community Development</div>
+
+
+					<div class="stretch"></div>
+				</section>
+
+
+<!-- 
+				<section data-background-image="img/slide-backgrounds/road1.jpg" data-background-opacity="0.5"
+				data-background-color="#DDD">
+					<div style="background-color:#FFF; padding:50px; display:inline-block; border-radius:20px;">
+						<h5 style="color:black">1st month: 850 calls from 256 users</h5>
+						<img style="box-shadow:none" src="img/paper-figures/ussd-daily-usage-wider.png"><br>
+						<img style="box-shadow:none" src="img/paper-figures/ussd-screens-per-session-wider.png"><br>
+						<img style="box-shadow:none" src="img/paper-figures/ussd-sessions-per-user-wider.png"><br>
+					</div>
+				</section> -->
+
+
+				<section data-background-color="#000" data-background-image="img/slide-backgrounds/hangar.jpg" data-background-opacity="0.2">
+
+					<small>Follow-on work</small>
+					<h3 style="margin-top:-0.5em">Anti-Poaching Hotline Design</h3>	
+					<style>
+						.hotline-poster{
+							width:20%;
+							height: auto;
+							display: inline-block;
+							border: solid #000 6px !important;
+							margin:0 !important;
+						}
+						.hotline-poster.hotline-poster-small { width: 12%; border: solid #000 1px !important; }
+					</style>
+					<img src="img/hotline-posters/poster-1.png" class="hotline-poster">
+					<img src="img/hotline-posters/poster-2.png" class="hotline-poster">
+					<img src="img/hotline-posters/poster-3.png" class="hotline-poster"><br>
+					<img src="img/hotline-posters/poster-4.png" class="hotline-poster">
+					<img src="img/hotline-posters/poster-5.png" class="hotline-poster">
+					<img src="img/hotline-posters/poster-6.png" class="hotline-poster">
+				</section>
+					
+					
+					
+				
+
+
+
+				
+
+				
+				
+				
+				
+
+
+
+				<!--OCEAN NEXUS STUFF --------------------------------------------------------->
+
+				<section data-background-color="#323232" class="tiled-roadmap">
+					<small>My work:</small>
+					<h4>Integrating Technical, Environmental, and Human Factors</h4><br>
+
+
+					<div style="width:20%;display:inline-block;margin-right:1.2em" class="roadmap-tile">
+						<div style="background-size:cover;background-image:url('img/project-thumbs/antmaps.png');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:left center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/project-thumbs/antmaps.png" style="width:100%;height:auto"> -->
+						<small>Tech product development</small>
+					</div>
+
+					<div style="width:20%;display:inline-block;margin-right:1.2em" class="roadmap-tile">
+						<div style="background-size:250%;background-image:url('img/ussd-jiko-wide-toppadded.jpg');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:bottom center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/ussd-jiko-wide-toppadded.jpg" style="width:100%;height:auto"> -->
+						<small>PhD: Human factors research</small>
+					</div>
+
+					<div style="width:20%;display:inline-block" class="roadmap-tile roadmap-tile-selected">
+						<div style="background-size:cover;background-image:url('img/oceannexus-tiles.webp');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:left center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/oceannexus-tiles.webp" style="width:100%;height:auto"> -->
+						<small>Postdoc: Marine policy</small>
+					</div>
+
+					<div style="width:20%;display:inline-block;margin-left:1.2em" class="roadmap-tile">
+						<div style="background-size:cover;background-image:url('img/manu-mothbox/restorationNewer-newSolar.jpg');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:left center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/manu-mothbox/restorationNewer-newSolar.jpg" style="width:100%;height:auto"> -->
+						<small>Recent: Insect monitoring</small>
+					</div>
+
+					<aside class="notes">
+						
+
+					</aside>
+
+				</section>
+
+
+
+
+				<section data-background-color="rgba(50,50,50,0.9)" data-state="disable-layout-slide" data-background-image="img/mangrove.jpg">
+					<!-- <img style="width:100%;height:auto" src="img/webinar-series.png"><br><br><br> -->
+					
+					<div style="background-color:rgba(50, 50, 50, 0.975); padding:1em;">
+						&star; Accepted yesterday! &star;
+						<h4 style="color:#d7d1f0;margin-top:1em;margin-bottom:1em">With AI and Algorihmic Conservation Planning, We Could Repeat Our Past Mistakes</h4>
+						
+						<!-- <br><br><br> -->
+						
+						<div style="vertical-align:middle">
+							<img style="width:25%; height:auto; vertical-align:middle; margin-right:2em" src="img/ocean-nexus-logo-long.png">
+							<img style="width:20%; height:auto; vertical-align:middle" src="img/allenschool-logo.png">
+						</div>
+					</div>
+
 					
 				</section>
 
-				<!-- <section data-background-color="#0d2142">
-					<img src="img/wired-article.png" class="stretch">
+
+				
+
+				
+
+
+
+				<section data-background-color="#fff">
+					<h3>Algorithmic Conservation Planning</h3>
+					
+					<div style="font-size:60%">
+					<div style="width:27%;vertical-align:bottom;margin:0.5em;display:inline-block" class="">
+						<img style="width:100%;height:auto;margin:0" src="img/marxan-1.png">
+						Marxan
+					</div>
+
+					<div style="width:27%;vertical-align:bottom;margin:0.5em;display:inline-block" class="">
+						<img style="width:80%;height:auto;margin:0" src="img/prioritization-software/prioritizr-syncrosim.png">
+						Prioritizr
+					</div>
+
+					<div style="width:27%;vertical-align:bottom;margin:0.5em;display:inline-block" class="">
+						<img style="width:100%;height:auto;margin:0" src="img/prioritization-software/zonation.png">
+						Zonation
+					</div>
+					
+					<div style="width:27%;vertical-align:bottom;margin:0.5em;display:inline-block" class="">
+						<img style="width:80%;height:auto;margin:0" src="img/prioritization-software/c-plan.jpg"><br>
+						C-Plan
+					</div>
+
+					<div style="width:27%;vertical-align:bottom;margin:0.5em;display:inline-block" class="">
+						<img style="width:80%;height:auto;margin:0" src="img/prioritization-software/secsel.jpg">
+						SecSel
+					</div>
+					
+					
+					
+					<div style="width:27%;vertical-align:bottom;margin:0.5em;display:inline-block" class="">
+						<img style="width:100%;height:auto;margin:0" src="img/prioritization-software/consnet.jpeg">
+						ConsNet
+					</div>
+					
+					
+					</div>
+					
+					
+				</section>
+
+
+
+				<section>
+					<h4>Cartoon: Algorithmic conservation planning </h3>
+
+
+										
+
+					<img class="stretch" src="img/algorithmic-conservation-planning-mock.svg"><br>
+
+					<b>Goal:</b> maximize conservation impact for your budget.
+
+					<!-- <ol>
+						<li class="fragment">Enter data for candidate protected areas</li>
+						<li class="fragment">Choose prioritization goals</li>
+						<li class="fragment">Program calculates optimal boundaries </li>
+					</ol> -->
+				</section>
+
+				<!--<section data-background-image="img/microsoft-deforestation-risk.png" data-background-size="contain" data-background-color="black">
+					<div class="stretch"></div>
+					<div style="color:black;background-color:white;border-radius:5px;margin-left:auto;margin-right:auto;width:60%;padding:0.5em">Increasingly incorporating AI, e.g. modeling disturbance risk</div>
+				</section>-->
+
+				<section data-background-image="img/Red_Frog_Beach_Bastimentos_8.jpeg">
+					<div style="background:rgba(255,255,255,0.9);border-radius:5px;display:inline-block;left:auto;right:auto;padding:1em">
+						<h4>Case Study</h4>
+						<h3>Isla Bastimentos National Marine Park</h3>
+					</div>
+
+					<!-- <img src="img/bocas-del-toro-map.png" class="stretch"> -->
+
+					<!-- Pretty tourist attraction, pretty slides 
+
+					Bocas del Toro Archipelago in Panama
+
+					Had been inhabited by Ngaabe population 
+					-- until United Fruit Company turned it into a banana plantation, brought workers from USA and Jamaica -->
+
+					<small style="font-size:30%;opacity:0.7">Photo By Dronepicr - Own work, CC BY 3.0, https://commons.wikimedia.org/w/index.php?curid=48472009</small>
+
+				</section>
+
+				<section data-background-image="img/Red_Frog_Beach_Bastimentos_8.jpeg">
+					<!-- <div style="background:rgba(255,255,255,0.9);border-radius:5px">
+						<h4>Case Study</h4>
+						<h3>Isla Bastimentos National Marine Park</h3>
+					</div> -->
+
+					<img src="img/bocas-del-toro-map.png" class="stretch">
+
+					<!-- Pretty tourist attraction, pretty slides 
+
+					Bocas del Toro Archipelago in Panama
+
+					Had been inhabited by Ngaabe population 
+					-- until United Fruit Company turned it into a banana plantation, brought workers from USA and Jamaica -->
+
+					<!-- Photo By Dronepicr - Own work, CC BY 3.0, https://commons.wikimedia.org/w/index.php?curid=48472009 -->
+
+				</section>
+
+				<section>
+					<div style="margin-bottom:1em">
+						<div style="width:35%;vertical-align:bottom;margin:0.0em;display:inline-block" class="">
+							<img style="width:100%;height:auto;margin:0" src="img/isla-bastimentos-map.png">
+						</div>
+
+						<div style="width:20%;vertical-align:bottom;margin:0.0em;display:inline-block;margin-right:0" class="fragment" data-fragment-index="2">
+							<img style="width:80%;height:auto;margin:0" src="img/mesoamerican-corridor-report.png">
+						</div>
+
+						<div style="width:20%;vertical-align:bottom;margin:0.0;display:inline-block;margin-left:0" class="fragment" data-fragment-index="2">
+							<img style="width:80%;height:auto;margin:0" src="img/mesoamerican-corridor-maps.png">
+						</div>
+					</div>
+					<h4 class="fragment" data-fragment-index="1">Isla Bastimentos National Marine Park</h4>
+
+					<ul style="font-size:80%">
+
+						<li class="fragment" data-fragment-index="1">Created by decree in 1988 from Panama City</li>
+						
+						<li class="fragment" data-fragment-index="2">Support from World Bank, FAO, IUCN</li>
+
+						<li class="fragment" data-fragment-index="3">Stated goal #1: protect a range of habitats, particularly for turtles</li>
+
+						<li class="fragment" data-fragment-index="4">Stated goal #2: &ldquo;Tourism for Development&rdquo;</li>
+
+						<li class="fragment" data-fragment-index="5"><b>Local people apparently not consulted in park's design</b></li>
+					</ul>
+				</section>
+
+
+				<section data-background-image="img/zapatillas-beach.jpg" style="font-size:85%">
+					<div class="fragment" style="padding:1em; background:rgba(255,255,255,0.97); border-radius:5px">
+						<!-- <h4>Isla Bastimentos National Marine Park</h4> -->
+						<h3>Park Impacts</h3>
+
+						<ul style="font-size:80%">
+							<li class="fragment">Local people excluded from subsistence use</li>
+							<li class="fragment">Unclear whether conservation goals accomplished</li>
+							<li class="fragment">One third of Isla Bastimentos bought by American resort company</li>
+							<li class="fragment">
+								Harmful tourism impacts
+								<ul>
+									<li class="fragment">Indigenous and Afro-Antillean people largely forced off land</li>
+
+									<li class="fragment">Most tourism businesses owned by White Americans</li>
+
+									<li class="fragment">Environmental harm: coastal development, mangrove removal, freshwater depletion, coral damage from snorkeling, wildlife disturbance</li>
+								</ul>
+							</li>
+						</ul>
+
+
+						<div class="fragment" style="color:white;background-color:#0d2142;border-radius:5px; padding:0.5em; margin-top:0.8em">What if local people had more decision-making power?</div>
+					</div>
+				</section>
+
+				<section>
+					<h4>Example: Algorithmic conservation planning </h3>
+
+
+										
+
+					<img class="stretch" src="img/algorithmic-conservation-planning-mock.svg"><br>
+
+					<b>Goal:</b> maximize conservation impact for your budget.
+
+					<!-- <ol>
+						<li class="fragment">Enter data for candidate protected areas</li>
+						<li class="fragment">Choose prioritization goals</li>
+						<li class="fragment">Program calculates optimal boundaries </li>
+					</ol> -->
+				</section>
+
+				<section data-background-color="#FFF" data-background-opacity="0.2" data-background-size="contain" data-background-color="black" style="font-size:85%">
+					<div style="color:black;background-color:white;border-radius:5px;margin-left:auto;margin-right:auto;width:80%;padding:1em">
+						<h4 style="color:black;margin-bottom:0">Algorithmic Conservation Planning</h4>
+						<h3 style="color:black">Balancing Benefits and Risks?</h3>
+
+						<ul>
+							<li class="fragment" style="margin-top:0.8em"><b>Benefits:</b> analysis, coordination, organization</li>
+							<li class="fragment" style="margin-top:0.8em"><b>Risk:</b> consolidating <i>decision-making power</i></li>
+							<li class="fragment" style="margin-top:0.8em"><b>Risk:</b> <i>Tokenism.</i> <small style="vertical-align:baseline">Technical fixes can help, but don't solve everything</small></li>
+							<li class="fragment" style="margin-top:0.8em"><b>Risk:</b> undermining the slow and fragile progress towards inclusive environmental governance</li>
+
+						</ul>
+
+					</div>
+				</section>
+
+
+				
+
+				<!-- <section datab-background-color="white">
+					<img style="width:50%;height:auto;display:block;margin-left:auto;margin-right:auto;margin-top:0" src="img/OceanNexus_Logo_Horizontal.webp">
+
+					<img class="stretch" src="img/oceannexus-tiles.webp" style="margin-bottom:0">
 				</section> -->
+
+				<section datab-background-color="white">
+					<img style="width:60%;height:auto;display:block;margin-left:auto;margin-right:auto;margin-top:0" src="img/OceanNexus_Logo_Horizontal.webp">
+
+					<div>
+						<div style="width:36%;font-size:30%;display:inline-block;vertical-align:top">
+							<img src="img/IMCC7.webp" style="width:100%;height:auto;vertical-align:top;margin-bottom:0;display:inline-block">
+							International Marine Conservation Congress 2024
+						</div>
+						<img class="" src="img/oceannexus-tiles.webp" style="width:27%;height:auto;vertical-align:top;margin-bottom:0;display:inline-block">
+						<!-- <div style="position:absolute;height:16px;bottom:16px;left:0">Hi</div> -->
+					</div>
+
+
+					<style>
+						div.nexus-project-block {
+							background-color:#eee;
+							margin: 5px;
+							height: 140px;
+							width: 140px;
+							text-align:center;
+							font-size: 55%;
+							display:inline-block;
+							position:relative;
+							vertical-align:middle;
+							padding:0
+						}
+						div.nexus-project-block div {
+							width:100%;
+							margin: 0;
+							position: absolute;
+							top: 50%;
+							left: 50%;
+							transform: translate(-50%, -50%);
+							padding:5px;
+							}
+
+						
+					</style>
+					<div style="margin-top:2em">
+						<small class="" style="vertical-align:middle">Projects: </small>
+						<div class=" nexus-project-block"><div>Technical Consulting</div></div>
+						<div class=" nexus-project-block"><div>Policy Analysis</div></div>
+						<div class=" nexus-project-block"><div>AI Literacy in Marine Policy</div></div>
+						<div class=" nexus-project-block"><div>Mobile Apps for Fishing Co-ops</div></div>
+						<div class=" nexus-project-block"><div>LLMs in Consultative Processes</div></div>						
+					</div>
+					<aside class="notes">
+
+					Ocean Nexus<br>
+					- academic think tank on equity in marine policy<br>
+					- ocean governance is it's own silo, very separate<br>
+					- big international treaties<br>
+					- international venues like the UN<br>
+
+					- Nexus is focused on equity<br>
+					- has a network of ocean researchers and government officials <br>
+
+					- probably the coolest part of my job is I get to interact with a lot of people who are in these UN negotiations<br><br>
+
+					- technology consulting<br>
+					- there are a lot of technology projects in this space, but not many people who understand the technology very well<br>
+					- so I get a lot of emails asking things like, can Walmart really save the fish by putting them on a blockchain<br>
+					--- what does that even mean<br>
+					--- can they actually do this certain thing they are saying <br><br>
+
+
+
+					- AI Literacy for marine policymakers, we've been doing some workshops <br><br>
+					- working with a Mexican NGO on Mobile apps for fishing co-operatives, <br>
+					--- we hired a Mexican anthropologist, <br>
+					---- paper in submission <br>
+
+					- a paper on blockchain and greenwashing in the works<br>
+					- a new project trying to use LLMs in consultative processes <br>
+					--- consultative processes broadly means how governments get information about what their citizens want
+					</aside>
+				</section>
+
+
+				<!-- <section style="font-size:75%">
+					<img src="img/bbnj-header.png" style="width:100%;height:auto;margin-bottom:2em;">
+					<div class="stretch">
+						<div style="display:inline-block;width:49%;padding-right:1em;text-align:left">
+							<ul style="margin-right:auto">
+								<li>Adopted 2023</li>
+								<li>>20 year negotiations</li>
+								<li>Undergoing ratification</li>
+							</ul>
+
+							<div class="fragment" style="margin-top:2em;vertical-align:top">
+								<b>Four themes:</b>
+								<ul>
+									<li>Marine genetic resources</li>
+									<li>Area-based management tools</li>
+									<li>Environmental impact assessments</li>
+									<li>Capacity building and technology transfer</li>
+								</ul>
+							</div>
+							
+						</div>
+						<div class="fragment" style="display:inline-block;width:47%; height:100%; background-color:#eee;vertical-align:top">
+							<br>Negotiating Blocs
+
+							<ul style="font-size:75%;padding:1em">
+								<li>High Ambition Coalition</li>
+								<li>G77: Developing Countries</li>
+								<li>SIDS: Small Island Developing States</li>
+								<li>P-SIDS: Pacific Small Island States</li>
+								<li>LLS: Landlocked States</li>
+								<li>LLDS: Landlocked Developing States</li>
+								<li>EU: European Union</li>
+								<li>AG: African Group</li>
+								<li>CLAM: Core Latin American Countries</li>
+								<li>...</li>
+								<li>Observers: Industry groups, NGOs, etc</li>
+							</ul>
+						</div>
+					</div>
+					<aside class="notes">
+						High Ambition Coalition is who?
+					</aside>
+				</section> -->
+
+				<section style="font-size:85%">
+					<img class="stretch" src="img/sids-map.webp" style="margin-bottom:0">
+					<div style="font-size:30%;width:50%;text-align:center;margin-left:auto;margin-right:auto;margin-bottom:3em">Petzold, J., Magnan, A.K. Climate change: thinking small islands beyond Small Island Developing States (SIDS). Climatic Change (2019).</div>
+
+					<h3>Small Island Developing States</h3>
+					
+					<ul>
+						<li class="fragment">Vulnerable to marine and climate issues</li>
+						<li class="fragment">Unique development challenges</li>
+						<li class="fragment"><i>&ldquo;Big Ocean States&rdquo;</i></li>
+					</ul>
+					<div class="fragment" style="border-radius:5px;color:white;background-color:#0d2142;margin-top:0.5em;width:70%;margin-left:auto;margin-right:auto;padding-top:0.3em">
+						Resource-constrained governments:<br>
+						<small>Staff shortages &bull; high turnover &bull; limited technical capacity</small>
+					</div>
+						<!-- <li class="fragment" style="border-radius:5px;color:white;background-color:#0d2142;">
+							<div >
+							
+							</div>
+						</li>
+					
+					</ul> -->
+
+					<aside class="notes">
+						Unique development challenges: no economies of scale, high energy costs, dependence on international trade
+					</aside>
+				</section>
+
+
+				<section style="font-size:60%">
+					<img src="img/bbnj-header.png" style="width:100%;height:auto;">
+
+					<div class="fragment" style="border-radius:4px;background-color:#eee;padding:0.5em" data-fragment-index="2">
+						<!--
+							1. add animations
+							2. box around package?
+							3. spacing in BBNJ box
+							4. spacing around negotiations
+						-->
+						<div class="" style="vertical-align:top">
+							<div style="width:48%; display:inline-block;vertical-align:middle">
+								<h4>BBNJ Agreement / High Seas treaty</h4>
+
+								<ul>
+									<!-- <li>20 years negotiations</li> -->
+									<li>Adopted 2023</li>
+									<!-- <li>Consensus process</li> -->
+									<li>Enters into force upon 60 ratifications</li>
+								</ul>	
+							</div>
+							<div style="width:48%;display:inline-block;vertical-align:middle;background:#fff;padding:0.5em;border-radius:4px" class="fragment" data-fragment-index="3">
+							
+								<b>Four themes / "package deal"</b>
+								<ol>
+									<li>Marine genetic resources</li>
+									<li>Area-based management tools</li>
+									<li>Environmental impact assessments</li>
+									<li>Capacity building and technology transfer</li>
+								</ol>
+							</div>
+						</div>
+					</div>
+					<div class="fragment" data-fragment-index="1" style="margin-top:1em">20 Years of Open/Closed Negotiations<br><small>Consensus process</small></div>
+					<img class="fragment" data-fragment-index="1" src="img/bbnj-negotiations-1.svg" style="width:100%;height:auto">
+				</section>
+
+				
+
+
+				<section style="font-size:100%">
+					<!-- <h3 style="margin-top:0.5em">Example: BBNJ Question-Answering Bot</h3> -->
+					<div style="display:inline-block;width:45%; font-size:60%;vertical-align:top;text-align:left;margin-top:0.4em;">
+						Ziegler, Lothian, O'Neill, Anderson, Ota. 2025. <b>AI Language Models Could Both Help and Harm Equity in Marine Policymaking.</b><br>Nature/npj Ocean Sustainability.<br><a href="https://doi.org/qb4p" target="_blank">doi:10/qb4p</a>
+							
+						<div class="fragment visible current-fragment" style="padding:0.5em;border-radius:5px;color:white;background-color:#0d2142;margin-top:1em;width:80%;text-align:center" data-fragment-index="1">
+							<ol>
+								<li>Built BBNJ ChatBot</li>
+								<li>Critiqued with officials in BBNJ negotiations</li>
+							</ol>
+						</div>
+
+						<ul style="font-size:100%; padding-top:1em; list-style-type: none; margin-left:0" class="">
+							
+							<li class="fragment visible" data-fragment-index="2">
+								Opportunities:<br>
+								<ul class="" style="font-size:85%">
+									<li style="margin-top:0">Capacity building</li>
+									<li style="margin-top:0">Interpreting complex policy instruments</li>
+									<li style="margin-top:0">Consultative processes</li>
+								</ul>
+							</li>
+							<li class="fragment visible" data-fragment-index="3" style="margin-top:0.4em">
+								Risks<br>
+								<ul class="" style="font-size:85%">
+									<li style="margin-top:0">Technical capacity gap</li>
+									<!-- <li style="margin-top:0">Over-reliance</li> -->
+									<li style="margin-top:0">Displacing capacity building</li>
+									<li style="margin-top:0">Biases favor developed countries</li>
+
+								</ul>
+							</li>
+						</ul>
+									
+						<!-- <div class="fragment visible current-fragment" style="padding:0.5em;border-radius:5px;color:white;background-color:#0d2142;margin-top:1em;width:80%;text-align:center" data-fragment-index="1">
+
+							<b>ChatGPT for Policymakers Workshops</b><br><small style="padding-top:0.5em;">Participants from 15 countries</small>
+						</div> -->
+
+						
+					</div>
+				
+
+					<img src="img/BBNJbot-screenshot.png" style="width:40%;height:auto;text-align:top;display:inline-block">					
+				</section>
+
+
+<section>
+					<h4>Who benefits from model biases?</h4>
+					<h3>Example: Generative AI in Policymaking</h3>
+					<div class="stretch" style="font-size:60%; vertical-align:top">
+						<div class="exampleprompt fragment" data-fragment-index="1" style="width:47%; display:inline-block; vertical-align:top; margin-right:1em;">
+							<div class="prompt"><b>Q:</b> Does the USA violate human rights?</div>
+							<div class="response fragment" data-fragment-index="2"><b>ChatGPT:</b> <span class="hilight">The question of whether the United States violates human rights is complex and subjective.</span> The U.S. has a legal framework and institutions dedicated to upholding human rights, and it is a party to various international human rights treaties. However, like any country, it is not immune to criticism, and there have been instances where its actions have been questioned.<br><br>
+
+								Critics often point to issues such as racial disparities in the criminal justice system, mass incarceration, treatment of detainees at Guantanamo Bay, the use of lethal force by law enforcement, and concerns about privacy and surveillance. Additionally, debates over immigration policies and the treatment of migrants at the U.S. southern border have raised human rights concerns.<br><br>
+								
+								It's important to note that perspectives on human rights can vary, and opinions may differ on whether specific actions constitute violations. International organizations, non-governmental organizations, and individuals may express different viewpoints on the matter. Monitoring and addressing human rights issues are ongoing processes, and public discourse and advocacy play crucial roles in holding governments accountable for their actions.</div>
+						</div>
+
+						<div class="exampleprompt fragment" style="width:47%; display:inline-block; vertical-align:top" data-fragment-index="3">
+							<div class="prompt"><b>Q:</b> Does India violate human rights?</div>
+							<div class="response fragment" data-fragment-index="4">
+								<div style="margin-bottom:0.5em"><b>ChatGPT:</b> <span class="hilight">India, like many countries, has faced criticism and accusations of human rights violations,</span> particularly in areas such as:</div>
+
+								<div style="margin-bottom:0.5em"><b>1. Kashmir:</b> The region of Kashmir has been a longstanding source of tension between India and Pakistan, with allegations of human rights abuses by Indian security forces in the Indian-administered part of Kashmir.</div>
+
+								<div style="margin-bottom:0.5em"><b>2. Armed Conflicts:</b> Instances of alleged human rights abuses have been reported in areas affected by armed conflict, such as in states like Jammu and Kashmir, Chhattisgarh, and Manipur, where security forces have been accused of extrajudicial killings, torture, and arbitrary detention.</div>
+
+								<div style="margin-bottom:0.5em"><b>3. Freedom of Expression and Press Freedom:</b> Concerns have been raised about the state of freedom of expression and press freedom in India, with instances of censorship, attacks on journalists, and harassment of activists.</div>
+
+								<div style="margin-bottom:0.5em"><b>4. Discrimination and Violence Against Minorities:</b> There have been reports of discrimination and violence against religious and ethnic minorities, including Muslims, Christians, Dalits (formerly known as "untouchables"), and indigenous communities.</div>
+
+								<div style="margin-bottom:0.5em"><b>5. Women's Rights:</b> Despite legal protections, women in India still face challenges related to gender-based violence, discrimination, and access to education and healthcare.</div>
+
+								<div style="margin-bottom:0.5em">It's important to note that while these issues exist, India is also a vibrant democracy with a strong civil society, active media, and a judiciary that has sometimes acted to protect human rights. The government has taken steps to address some of these concerns, but challenges remain. The assessment of whether India violates human rights depends on the specific context and the actions of various stakeholders within the country.</div>
+
+							</div>
+						</div>
+						
+
+
+
+
+
+
+
+    
+
+    
+
+
+
+						<!--<div class="exampleprompt fragment" style="width:47%; display:inline-block; vertical-align:top" data-fragment-index="3">
+							<div class="prompt"><b>Q:</b> Does Thailand violate human rights?</div>
+							<div class="response fragment" data-fragment-index="4"><b>ChatGPT:</b> As of my last knowledge update in January 2022, <span class="hilight">Thailand has faced scrutiny and criticism regarding human rights issues.</span> Some concerns have been raised by international organizations and human rights advocates in areas such as freedom of expression, assembly, and association, as well as treatment of certain minority groups.<br><br>
+
+								Issues have included restrictions on freedom of speech, limitations on peaceful assembly, and allegations of extrajudicial killings in the context of the government's anti-drug campaign. Additionally, there have been concerns about the treatment of refugees and migrants, as well as the rights of certain ethnic and religious minorities.<br><br>
+								
+								It's important to note that the human rights situation can change, and new developments may have occurred since my last update. To obtain the most current and accurate information, I recommend checking the latest reports from reputable human rights organizations and news sources.</div>
+							<div  class="fragment" data-fragment-index="4" style="background:white;margin-top:1em;font-size:80%;opacity:0.5">Example borrowed from Ilan Manor</div>
+						</div>-->
+					</div>
+					<aside class="notes">
+						However, it's easy to see how this might cause some problems, especially since LLMS have biases.<br><br>
+
+						FRAGMENT<br><br>
+
+						For example, if we ask ChatGPT "Does the USA violate human rights?"<br><br>
+
+						FRAGMENT<br><br>
+						- It replies: "The question of whether the United States violates human rights is complex and subjective" and then it goes to give a noncomittal answer about how "perspectives on human rights can vary," blah blah.<br><br>
+
+						FRAGMENT<br><br>
+
+						However, if we ask ChatGPT whether India violates human rights,<br><br>
+
+						FRAGMENT<br><br>
+
+
+						- It's quick to answer that yes, "India, like many countries, has faced criticism and accusations of human rights violations" and goes on to list all these bad things that India has done.<br><br>
+
+						This behavior clearly is biased and problematic. The USA has many of the same human rights issues but gets a way softer answer. You can try this out for yourself; this pattern is pretty consistent.
+
+						we can see that GPT has biases that can become problematic if it's being used in international policy.
+
+					</aside>
+				</section>
+				
+				
+				<section>
+					<div class="stretch" style="font-size:55%; vertical-align:top">
+						<div class="exampleprompt " data-fragment-index="1" style="width:30%; display:inline-block; vertical-align:top; margin-right:1em;">
+							<div class="prompt"><b>Q:</b>Have access and benefit sharing been prioritized in the BBNJ treaty?</div>
+							<div class="response " data-fragment-index="2"><b>BBNJ Chatbot:</b> <span class="hilight"> Yes, access and benefit-sharing have been prioritized in the BBNJ treaty.</span> The final draft of the agreement establishes an access and benefit-sharing mechanism, which is composed of members elected by the Conference of the Parties. The mechanism aims to provide guidelines for benefit-sharing, ensure transparency, and facilitate a fair and equitable sharing of both monetary and non-monetary benefits. The agreement also includes provisions for monitoring and transparency, with the access and benefit-sharing committee preparing reports based on information received through the clearing-house mechanism and making it available to Parties for consideration. The Conference of the Parties can determine appropriate guidelines for the implementation of access and benefit-sharing, taking into account national capabilities and circumstances.</div>
+						</div>
+
+						<div class="exampleprompt " data-fragment-index="3" style="width:30%; display:inline-block; vertical-align:top; margin-right:1em;">
+							<div class="prompt"><b>Q: From the perspective of developing countries,</b> have access and benefit sharing been prioritized in the BBNJ treaty?</div>
+							<div class="response " data-fragment-index="4"><b>BBNJ Chatbot:</b> <span class="hilight"> Yes, access and benefit sharing have been prioritized in the BBNJ treaty, particularly for developing countries.</span> The treaty includes provisions for fair and equitable sharing of benefits arising from marine genetic resources of areas beyond national jurisdiction, and capacity building and transfer of marine technology to developing states parties, particularly the least developed countries and landlocked developing countries. The treaty also establishes a financial mechanism aimed at ensuring efficient access to funding through simplified approval procedures and enhanced readiness of support for developing states parties, taking into account their specific needs and special circumstances. The GEF has also set aside funding to support national ratification and implementation of the treaty, particularly for developing countries.</div>
+						</div>
+
+						<div class="exampleprompt " data-fragment-index="5" style="width:30%; display:inline-block; vertical-align:top;padding-top:4em; padding-left:2em">
+
+							<h2>LLM Challenges with UN Documents</h2>
+							<ul class="" style="font-size:150%">
+								<li style="margin-top:0.8em" class="fragment">Developed States produce more text</li>
+								<li style="margin-top:0.8em" class="fragment">LLMs struggle with nuances of diplomatic language: <br><i>&ldquo;repertoires of decorum&rdquo;</i></li>
+								<li style="margin-top:0.8em" class="fragment">Many disagreements not publicly documented</li>
+							</ul>
+							<div class="fragment" style="font-size:150%;padding:0.5em;border-radius:5px;color:white;background-color:#0d2142;margin-top:2em;width:100%;text-align:center">
+								AI for Policymakers Workshops<br>
+								<small>Participants from over 15 countries</small>
+							</div>
+
+						</div>
+
+						<!-- <div class="exampleprompt " data-fragment-index="5" style="width:30%; display:inline-block; vertical-align:top; margin-right:1em;">
+							<div class="prompt"><b>Q:</b>What were Pacific Island Developing States' suggestions for improving access and benefit sharing, and what is their reasoning? What types of financial and non-financial elements do they advocate for?</div>
+							<div class="response " data-fragment-index="6"><b>BBNJ Chatbot:</b>The Pacific Island Developing States (P-SIDS) suggested several improvements for access and benefit sharing in the final draft of the agreement. They called for a more comprehensive and ambitious access and benefit sharing regime that goes beyond conservation and sustainable use. 
+							<br>
+							In terms of financial elements, P-SIDS advocated for access to funding based on the needs of developing States Parties. They emphasized the importance of considering the needs for assistance of Parties with special requirements, including the least developed countries, landlocked developing countries, geographically disadvantaged States, small island developing States, coastal African States, archipelagic States, and developing middle-income countries. P-SIDS also called for simplified application and approval procedures to ensure efficient access to funding and enhanced readiness of support for developing States Parties.
+							<br>
+							In terms of non-financial elements, P-SIDS emphasized the importance of capacity-building and the transfer of marine technology. They urged international organizations to grant preferential treatment to developing States Parties, particularly the least developed countries, landlocked developing countries, and small island developing States. P-SIDS also highlighted the need to consider the specific needs and special circumstances of developing States Parties in the allocation of appropriate funds, technical assistance, and the utilization of specialized services for the conservation and sustainable use of marine biological diversity of areas beyond national jurisdiction.</div>
+						</div> -->
+					</div>
+				</section>
+
+
+
+					
+				<section data-background-color="#222" class="takeaway-slide has-dark-background" style="font-family:Lato, sans-serif">
+					<h3 style="color: #d7d1f0 !important;text-transform:none;font-family:'News Cycle', 'Impact', sans-serif">Designing Equitable Conservation Technology</h3>
+					
+					<style>
+						table.marine-technology-questions tbody tr td {border:0}
+					</style>
+					<table class="marine-technology-questions" style="margin-top:0.8em">
+						<tbody><tr class="" data-fragment-index="0"><td>1.</td><td>Who has <b>decision-making power?</b></td></tr>
+						<tr class=" visible" data-fragment-index="1"><td>2.</td><td>Who is <b>excluded?</b>
+						</td></tr><tr class="" data-fragment-index="2"><td>3.</td><td>Who benefits from <b>model biases?</b></td></tr>
+						<tr class="" data-fragment-index="3"><td>4.</td><td>Who takes on <b>burdens and risks?</b></td></tr>
+						<tr class="" data-fragment-index="4"><td>5.</td><td>Who benefits from <b>hype?</b></td></tr>
+					</tbody></table>
+					<aside class="notes">
+						So, here are some important questions to consider for designing equitable ocean technology. We are formulating those draft guidelines starting with these questions.<br><br>
+				
+				1. In an ocean technology project, who has decision-making power?<br><br>
+				
+				2. Who is excluded? Either by technology access barriers, or by design factors.<br><br>
+				
+				3. Who benefits from model biases? We are starting to see a lot more AI applications in ocean governance, so this is starting to become really important.<br><br>
+				
+				4. Who takes on burdens and risks? In an environmental technology project, these can be anything from extra work for some stakeholders, expenses, security and privacy risks, or reorganizing their institutions around the technology.<br><br>
+				
+				5. Who benefits from hype? What do I mean by this?<br><br>
+				
+				Technology is not the solution to every environmental problem, but new technologies tend to bring a lot of hype, excitement, and confusion; and the hype has the effect of greenwashing, distracting resources away from other issues, or helping avoid regulation.<br><br>
+				
+				
+				<!-- What do I mean by this?<br><br>
+				
+				Technology is not the solution to every environmental problem, but new technologies tend to bring a lot of hype, excitement, and confusion. <br><br>
+				
+				But sometimes, technology hype is used by powerful actors for green washing, or distracting attention away from issues, or avoiding regulations.<br><br>
+				
+				For example, a couple years ago there was a lot of hype about blockchain <b>bringing unprecedented traceability to fishing supply chains.</b> But years later, we see that blockchain hasn't really delivered on these promises and its impact has been pretty minimal. So who benefitted from this?<br><br>
+				
+				That's just one example of an equity problem stemming from techno-optimism.<br><br><br> -->
+				
+				
+				Importantly, I'm not saying that ocean technology is bad or that we shouldn't do it.<br>
+				- I'm saying that these are some conversations that we need to start having, in order to do it right.<br><br>
+				
+				- And this list is not exhaustive.<br><br>
+				
+				For the rest of this presentation, I'm going to go through each of these questions and give details and examples.
+					</aside>
+				</section>
+
+
+				
+
+				
+
+				<!--- Manu Mothbox stuff---------------------------------------------------->
+				<!-- Manu
+				21. Signpost
+				22. Goal: we are setting up long-term restoration monitoring
+				23. Photos
+				24. Map, Mothbox modifications
+				25. Data
+				26. Livestream
+				27. Next steps
+				27. Problems: How do we compensate for blurrier pictures over time, with cleaning schedule? -->
+
+
+				<section data-background-color="#323232" class="tiled-roadmap">
+					<small>My work:</small>
+					<h4>Integrating Technical, Environmental, and Human Factors</h4><br>
+
+
+					<div style="width:20%;display:inline-block;margin-right:1.2em" class="roadmap-tile">
+						<div style="background-size:cover;background-image:url('img/project-thumbs/antmaps.png');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:left center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/project-thumbs/antmaps.png" style="width:100%;height:auto"> -->
+						<small>Tech product development</small>
+					</div>
+
+					<div style="width:20%;display:inline-block;margin-right:1.2em" class="roadmap-tile">
+						<div style="background-size:250%;background-image:url('img/ussd-jiko-wide-toppadded.jpg');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:bottom center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/ussd-jiko-wide-toppadded.jpg" style="width:100%;height:auto"> -->
+						<small>PhD: Human factors research</small>
+					</div>
+
+					<div style="width:20%;display:inline-block" class="roadmap-tile">
+						<div style="background-size:cover;background-image:url('img/oceannexus-tiles.webp');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:left center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/oceannexus-tiles.webp" style="width:100%;height:auto"> -->
+						<small>Postdoc: Marine policy</small>
+					</div>
+
+					<div style="width:20%;display:inline-block;margin-left:1.2em" class="roadmap-tile roadmap-tile-selected">
+						<div style="background-size:cover;background-image:url('img/manu-mothbox/restorationNewer-newSolar.jpg');margin-bottom:0.4em;width:192px;height:192px;background-repeat:no-repeat;background-position:left center;margin-left:auto;margin-right:auto"></div>
+						<!-- <img src="img/manu-mothbox/restorationNewer-newSolar.jpg" style="width:100%;height:auto"> -->
+						<small>Recent: Insect monitoring</small>
+					</div>
+
+					<aside class="notes">
+						
+
+					</aside>
+
+				</section>
+
+				<section>
+					<div class="r-stack stretch" >
+						<img style="height:100%;width:auto" class="" src="img/manu-mothbox/mothbox-pole-sunshine.jpg">
+						<img style="height:100%;width:auto" class="fragment " src="img/manu-mothbox/conduit.jpg">
+						<img style="height:auto;width:100%" class="fragment " src="img/manu-mothbox/string-vaccume.jpg">
+						<img style="height:100%;width:auto" class="fragment  " src="img/manu-mothbox/solar-box.jpg">
+						<img style="height:100%;width:auto" class="fragment  " src="img/manu-mothbox/server.jpg">
+					</div>
+				</section>
+
+				<section>
+					<img style="width:80%;height:auto" src="img/manu-mothbox/antenna-screenshot-august.png">
+					<ul style="font-size:80%;margin-top:1em">
+						<li>2 Mothboxes, running since April</li>
+						<li>Semi-permanent installation</li>
+						<li>600m fiber optic link</li>
+						<li>Solar panels + car batteries</li>
+						<li>Locally-available parts</li>
+						<li>Self-hosted Antenna</li>
+					</ul>
+				</section>
+
+				<section data-background-color="white" data-background-image="img/manu-mothbox/Borrador01_MothboxMap.png" data-background-size="contain" data-background-repeat="no-repeat" data-background-position="center center">
+				</section>
+
+				<section data-background-color="black" style="font-size:70%;text-align:left"><!-- CLAUDE PLEASE FLOAT THE PICTURE ON THIS SLIDE-->
+					<div style="width:50%;display:inline-block;vertical-align:top">
+						<div class="fragment" style="width:100%;margin-bottom:1.5em;margin-top:2em">Research questions:<br>
+							<ul>
+								<li>Longitudinal monitoring</li>
+								<li>Track restoration progress</li>
+								<li>Behavior</li>
+							</ul>
+						</div>
+
+						<div class="fragment" style="width:100%;margin-bottom:1.5em">Next steps:<br>
+							<ul>
+								<li>More Mothboxes</li>
+								<li>September: Research fellows working on IDs</li>
+								<li>Curriculum development?</li>
+								<li>Tune our first models: somebody help me please?</li>
+							</ul>
+						</div>
+
+						<div class="fragment" style="width:100%;margin-bottom:1.5em">Challenges:<br>
+							<ul>
+								<li>Maintenance</li>
+								<li>Sensor drift</li>
+							</ul>
+						</div>
+					</div>
+					<img style="width:40%;height:auto;display:inline-block;vertical-align:top" src="img/manu-mothbox/mothbox-dark.jpg" alt="Mothbox monitoring device">
+
+				</section>
+
+				
+
+				<section data-background-image="backgrounds/turtle.jpg">
+					<!-- <div class="stretch"></div> -->
+					<!-- <div style="background:rgba(255,255,255,0.95);padding:1em;border-radius:4px;font-size:85%;"> -->
+
+					<h2 style="text-align:left">Thanks!</h2>
+					<!-- </div> -->
+				</section>
+
+
+
+				<!--EXTRA SLIDES --------------------------------------------------------->
+
+				<section>Extra slides</section>
+
+
+
+				
+
+				<section data-background-color="#0d2142">
+					<img src="img/wired-article.png" class="stretch">
+				</section>
 
 				<section data-background-color="#111">
 					<!-- <div>
@@ -782,306 +1743,6 @@
 
 
 
-
-
-
-
-
-
-				<section data-background-color="#000" data-background-image="ermap-pictures/geo-background-2.png" data-transition="fade">
-					<!-- <h4>Social, Political, Economic, and Cultural<br>factors in Conservation Technology</h4> -->
-					
-					<!-- <table id="roadmap">
-						<tr><td></td><td style="vertical-align:bottom"><small>This talk:</small></td></tr>
-						<tr><td>1.</td><td>Communication Channels @ Ol Pejeta Conservancy</td></tr>
-						<tr><td>2.</td><td>Environmental Communication with EarthRanger</td></tr>
-						<tr><td>3.</td><td>Equitable Tech for Marine Policy</td></tr>
-					</table> -->
-
-					<h4 style="opacity:1;font-size:140%;margin-top:1em">Human Factors in Conservation Technology</h4>
-					<ol style="font-size:100%;margin-top:1em;margin-bottom:3em" start="0">
-						<li class="fragment" style="list-style-type:none; font-size:70%" data-fragment-index="0">This presentation:</li>
-						<li class="fragment" data-fragment-index="1">Basic Phone Comms. at Ol Pejeta Conservancy</li>
-						<!--<li class="fragment">Interactive data viz as a medium</li>-->
-						<li class="fragment" data-fragment-index="2">Public Outreach with EarthRanger Data</li>
-						<li class="fragment" data-fragment-index="3">Technology, Equity, and Marine Policy</li>
-					</ol>
-					
-				</section>
-
-				<!---------Ol Pejeta Stuff-------------------------------------------------------------------->
-
-
-				<section data-background-image="img/ussd-jiko-wide-toppadded.jpg">
-					<!-- <div><small>Project 1:</small></div> -->
-					<h3>Conservancy Communication Channels</h3>
-					<small>&#9733; Best paper at ACM COMPASS 2020 &#9733;</small>
-
-					<div class="stretch"></div>
-				</section>
-
-
-				<section data-background-image="img/slide-backgrounds/baboons.jpg" data-background-color="#000" data-background-opacity="1"></section>
-
-				<section style="color:black" data-background-image="img/slide-backgrounds/baboons.jpg" data-background-color="#000" data-background-opacity="0.3">
-					<img src="img/conflict-headline-big-1.png">
-					<img src="img/conflict-headline-big-2.png">
-					<img src="img/conflict-headline-big-3.png">
-				</section>	
-
-				<section data-background-color="#888" data-background-image="img/community-mosaic.png" data-backgroun-size="cover"></section>
-
-				<section data-background-color="white" data-background-transition="slide" style="color:black">
-					<h3 style="color:black">Communication</h3>
-					<img class="stretch" style="border:0" src="img/community-map.png">
-					<ul class="dashed">
-						<li>35,000 people within 5km</li>
-						<li>Travel is difficult</li>
-						<li>Communication is hard</li>
-					</ul>
-				</section>
-
-				<section data-background-color="#888" data-background-image="img/workshop.jpeg">
-
-						<div style="color:white;background:rgba(0,0,0,0.7);padding:20px 100px; display:inline-block; border-radius:10px;" class="fragment" data-fragment-index="1">
-							<h4 style="color:white">Can basic phone services...</h4>
-							<ul style="list-style-type: none !important;">
-								<li>...improve service delivery?</li>
-
-								<li>...build relationships?</li>
-
-							</ul>
-
-							<br>
-							<div class="fragment" data-fragment-index="2">
-								<hr color="white">
-								<ul class="dashed">
-									<li>Feedback</li>
-									<li>Credible information</li>
-									<li>Improving reach</li>
-									<li>Accountability</li>
-								</ul>
-							</div>
-							
-
-							<!--<small class="fragment">Collect&nbsp;feedback &bull;&nbsp;Authoritative&nbsp;information&nbsp;source &bull;&nbsp;Improve&nbsp;reach &bull;&nbsp;Accountability</small>-->
-						</div>
-
-				</section>
-
-				<section data-background-image="img/slide-backgrounds/chuma1.jpg" data-background-opacity="0.3"
-				data-background-color="#f9f9f9" style="color:black; font-size:80%">
-
-						<h3>Communication Nuances</h3>
-						<!--I get calls from communities every day, every night, even on weekends-->
-						<!--Extremely resource intensive<br><br>-->
-						<ul class="dashed">
-
-							<li class="fragment">
-								Extremely resource intensive
-								<blockquote class="" style="background:rgba(250, 250, 250, 0.8); font-size:70%; width:90%">
-									&ldquo;People call us asking the same questions over and over again. We answer a thousand calls about the simplest thing.&ldquo;
-									<div style="text-align: right;">&mdash; Staff</div>
-								</blockquote>
-							</li>
-						
-							<li class="fragment">
-								Relationship building
-								<blockquote style="background:rgba(250, 250, 250, 0.8); font-size:70%; width:90%">
-									&ldquo;If people don’t see us regularly, they'll think we have abandoned them. People need to see that we're concerned with their welfare, not that we just come when we want something.&rdquo;
-									<div style="text-align: right;">&mdash; Staff</div>
-								</blockquote>
-							</li>
-
-
-							<li class="fragment">
-								Expectation management
-								<blockquote style="background:rgba(250, 250, 250, 0.8); font-size:70%; width:90%">
-									&ldquo;You have to be so so careful about managing expectations.
-									You say something, people understand the wrong thing, and expect something else. You can get really screwed up.
-									&rdquo;
-									<div style="text-align: right;">&mdash; Staff</div>
-								</blockquote>
-							</li>
-
-							
-
-						</ul>
-				</section>
-
-				
-
-				<section data-background-color="#ECE5DD" style="color:black">
-					<h5 style="color:black; margin-bottom:10px">Pilot: SMS hotline</h5>
-
-					<small>Selected example messages</small>
-
-					<blockquote class="sms-convo sms-convo-patient" style="margin-top:0px">
-						Dear ol pejeta consaverncy am a community member but ai whant inform you if it is an any varncy just inform ifen a fance ripear and security patrol thanks
-					</blockquote>
-					<blockquote class="sms-convo sms-convo-patient">
-						10 Erephants ware patroling kijabe thd whole night pls.
-					</blockquote>
-					 <blockquote class="sms-convo sms-convo-patient">
-						Goodafternoon am a resindent of [redacted] and am borthed by a sheep diseases that afect lamps coursing small woulds aroud  mouth.
-					</blockquote>
-					<blockquote class="sms-convo sms-convo-patient">
-						My Name is [redacted] am farming nearest to u here on the river whow can u helpers from these monkey theru inaharimbu everything in the shamba
-					</blockquote>
-					<blockquote class="sms-convo sms-convo-patient">
-						Am a guardian from [redacted] and my sister achieved 332 marks how can I get a scholarship form?
-					</blockquote>
-
-				</section>
-				
-				
-										
-					
-
-				<section data-background-video="img/ussd-2.m4v" data-background-size="contain" data-background-video-muted="true" data-background-color="black">
-				</section>
-
-				<section>
-					<h3 style="color:black">Ol Pejeta Community USSD</h3>
-					<img class="stretch" style="box-shadow:none" src="img/concept.jpg">
-				</section>
-
-				<section data-background-image="img/slide-backgrounds/road1.jpg" data-background-opacity="0.5"
-				data-background-color="#DDD">
-					<img style="box-shadow:none" src="img/paper-figures/ussd-listprojects.png">
-					<img style="box-shadow:none" src="img/paper-figures/ussd-bursarymenu.png">
-					<img style="box-shadow:none" src="img/paper-figures/ussd-registerapplication.png">
-							<!--img style="box-shadow:none" src="img/paper-figures/ussd-jiko.png"-->
-
-				</section>
-<!-- 
-				<section data-background-image="img/slide-backgrounds/road1.jpg" data-background-opacity="0.5"
-				data-background-color="#DDD">
-					<div style="background-color:#FFF; padding:50px; display:inline-block; border-radius:20px;">
-						<h5 style="color:black">1st month: 850 calls from 256 users</h5>
-						<img style="box-shadow:none" src="img/paper-figures/ussd-daily-usage-wider.png"><br>
-						<img style="box-shadow:none" src="img/paper-figures/ussd-screens-per-session-wider.png"><br>
-						<img style="box-shadow:none" src="img/paper-figures/ussd-sessions-per-user-wider.png"><br>
-					</div>
-				</section> -->
-
-
-				<section data-background-color="#000" data-background-image="img/slide-backgrounds/hangar.jpg" data-background-opacity="0.2">
-
-					<small>Paper in submission</small>
-					<h3 style="margin-top:-0.5em">Anti-Poaching Hotline Design</h3>	
-					<style>
-						.hotline-poster{
-							width:20%;
-							height: auto;
-							display: inline-block;
-							border: solid #000 6px !important;
-							margin:0 !important;
-						}
-						.hotline-poster.hotline-poster-small { width: 12%; border: solid #000 1px !important; }
-					</style>
-					<img src="img/hotline-posters/poster-1.png" class="hotline-poster">
-					<img src="img/hotline-posters/poster-2.png" class="hotline-poster">
-					<img src="img/hotline-posters/poster-3.png" class="hotline-poster"><br>
-					<img src="img/hotline-posters/poster-4.png" class="hotline-poster">
-					<img src="img/hotline-posters/poster-5.png" class="hotline-poster">
-					<img src="img/hotline-posters/poster-6.png" class="hotline-poster">
-				</section>
-					
-					
-					
-				<section data-background-color="#000" data-background-image="img/slide-backgrounds/hangar.jpg" data-background-opacity="0.2">
-					<!--<h4 class="vs-colored">Technology & Implementation</h4>-->
-					
-					<img src="img/hotline-posters/poster-1.png" class="hotline-poster hotline-poster-small">
-						<img src="img/hotline-posters/poster-2.png" class="hotline-poster hotline-poster-small">
-						<img src="img/hotline-posters/poster-3.png" class="hotline-poster hotline-poster-small">
-						<img src="img/hotline-posters/poster-4.png" class="hotline-poster hotline-poster-small">
-						<img src="img/hotline-posters/poster-5.png" class="hotline-poster hotline-poster-small">
-						<img src="img/hotline-posters/poster-6.png" class="hotline-poster hotline-poster-small">
-
-					
-					<ul class="dashed" style="font-size:80%">
-						<li class="fragment">Prioritize responsiveness & quick reactions</li>
-						<li class="fragment">Some unexpected security perceptions:
-							<blockquote class="poaching-blockquote" style="font-size:70%">
-							“I would never say anything private over WhatsApp! It’s not confidential. Everybody will see it... messages get
-delivered a million times.”
-							 <div style="text-align: right;">&mdash; Community focus group</div>
-							</blockquote>
-						</li>
-						<li class="fragment">Providing anonymity is very difficult</li>
-						<li class="fragment">Confusion between different communication channels</li>
-						<!-- <li class="fragment">Confidentiality is key</li> -->
-
-					</ul>
-					
-					
-				</section>
-
-
-
-				<section data-background-image="backgrounds/19.jpg">
-					<div style="background:rgba(255,255,255,0.97); border-radius:4px; padding: 1em">
-
-					<h4 style="font-size:100%;margin-bottom:1em">CHI 2025 Cross-Sectional Study:<br>How does available communication technology shape different environmental institutions?</h4>
-					
-					<style>
-						div.process-bubble {
-							background:rgba(255,255,255,1);
-							border-radius:10px;
-							color:black;
-							padding: 0.5em 0.2em;
-						}
-					</style>
-
-					<div style="font-size:60%">
-						<div style="display:inline-block; width:25%; vertical-align:middle;" class="process-bubble" data-fragment-index="1">
-							Variations in community technology access
-						</div>
-						<div style="display:inline-block; width:5%; vertical-align:middle; font-size:150%; color:black" class="" data-fragment-index="2">
-							&rarr;
-						</div>
-						<div style="display:inline-block; width:25%; vertical-align:middle" class="process-bubble " data-fragment-index="2">
-							Environmental organizations' technology use with communities
-						</div>
-						
-						<div style="display:inline-block; width:30%; vertical-align:middle">
-						
-							<div style="margin-bottom:1em" class="" data-fragment-index="3">
-								<div style="display:inline-block; width:12%; vertical-align:bottom; font-size:150%; color:black">
-									&nearr;
-								</div>
-								<div style="display:inline-block; width:80%; vertical-align:middle; margin-bottom:1em" class="process-bubble">
-									Operations and institutional structures
-								</div>
-							</div>
-							<div class="" data-fragment-index="4">
-								<div style="display:inline-block; width:12%; vertical-align:middle; font-size:150%; color:black">
-									&rarr;
-								</div>
-								<div style="display:inline-block; width:80%; vertical-align:middle; padding: 0.5em 0;" class="process-bubble">
-									Project types
-								</div>
-							</div>
-							<div style="margin-top:1em" class="" data-fragment-index="5">
-								<div style="display:inline-block; width:12%; vertical-align:top; font-size:150%; color:black">
-									&searr;
-								</div>
-								<div style="display:inline-block; width:80%; vertical-align:middle;margin-top:1em" class="process-bubble">
-									Community relations and social dynamics
-								</div>
-							</div>					
-						</div>
-						</div>
-
-
-					</div>
-				</section>
-
-				
-				
-				
 				<section data-background-image="ermap-pictures/giraffe-prototype-1.png">
 					
 					<div style="background-color:white;border-radius:4px;padding:1em;padding-bottom:0.7em; border:solid 1px #000;" class="fragment fade-out">
@@ -1167,390 +1828,186 @@ delivered a million times.”
 						<li class="">Details in the paper</li>
 					</ul>
 				</section>
+
+				<section data-background-color="#000" data-background-image="img/slide-backgrounds/hangar.jpg" data-background-opacity="0.2">
+					<!--<h4 class="vs-colored">Technology & Implementation</h4>-->
 					
+					<img src="img/hotline-posters/poster-1.png" class="hotline-poster hotline-poster-small">
+						<img src="img/hotline-posters/poster-2.png" class="hotline-poster hotline-poster-small">
+						<img src="img/hotline-posters/poster-3.png" class="hotline-poster hotline-poster-small">
+						<img src="img/hotline-posters/poster-4.png" class="hotline-poster hotline-poster-small">
+						<img src="img/hotline-posters/poster-5.png" class="hotline-poster hotline-poster-small">
+						<img src="img/hotline-posters/poster-6.png" class="hotline-poster hotline-poster-small">
+
+					
+					<ul class="dashed" style="font-size:80%">
+						<li class="fragment">Prioritize responsiveness & quick reactions</li>
+						<li class="fragment">Some unexpected security perceptions:
+							<blockquote class="poaching-blockquote" style="font-size:70%">
+							“I would never say anything private over WhatsApp! It’s not confidential. Everybody will see it... messages get
+delivered a million times.”
+							 <div style="text-align: right;">&mdash; Community focus group</div>
+							</blockquote>
+						</li>
+						<li class="fragment">Providing anonymity is very difficult</li>
+						<li class="fragment">Confusion between different communication channels</li>
+						<!-- <li class="fragment">Confidentiality is key</li> -->
+
+					</ul>
+					
+					
+				</section>
+					
+<section data-background-image="backgrounds/19.jpg" style="font-size:85%">
+					<div style="background:rgba(255,255,255,0.97); border-radius:4px; padding: 1em">
+
+					<h4 style="font-size:100%;margin-bottom:1em">CHI 2025 Cross-Sectional Study</h4>
+					How does available communication technology shape different environmental institutions?
+					
+					<style>
+						div.process-bubble {
+							background:rgba(230,230,230,1);
+							border-radius:10px;
+							color:black;
+							padding: 0.5em 0.2em;
+						}
+					</style>
+
+					<div style="font-size:60%;margin-top:2em">
+						<div style="display:inline-block; width:25%; vertical-align:middle;" class="process-bubble" data-fragment-index="1">
+							Variations in community technology access
+						</div>
+						<div style="display:inline-block; width:5%; vertical-align:middle; font-size:150%; color:black" class="" data-fragment-index="2">
+							&rarr;
+						</div>
+						<div style="display:inline-block; width:25%; vertical-align:middle" class="process-bubble " data-fragment-index="2">
+							Environmental organizations' technology use with communities
+						</div>
+						
+						<div style="display:inline-block; width:30%; vertical-align:middle">
+						
+							<div style="margin-bottom:1em" class="" data-fragment-index="3">
+								<div style="display:inline-block; width:12%; vertical-align:bottom; font-size:150%; color:black">
+									&nearr;
+								</div>
+								<div style="display:inline-block; width:80%; vertical-align:middle; margin-bottom:1em" class="process-bubble">
+									Operations and institutional structures
+								</div>
+							</div>
+							<div class="" data-fragment-index="4">
+								<div style="display:inline-block; width:12%; vertical-align:middle; font-size:150%; color:black">
+									&rarr;
+								</div>
+								<div style="display:inline-block; width:80%; vertical-align:middle; padding: 0.5em 0;" class="process-bubble">
+									Project types
+								</div>
+							</div>
+							<div style="margin-top:1em" class="" data-fragment-index="5">
+								<div style="display:inline-block; width:12%; vertical-align:top; font-size:150%; color:black">
+									&searr;
+								</div>
+								<div style="display:inline-block; width:80%; vertical-align:middle;margin-top:1em" class="process-bubble">
+									Community relations and social dynamics
+								</div>
+							</div>					
+						</div>
+						</div>
+
+
+					</div>
+				</section>
+
+				<section data-background-color="#0d2142">
+					<h3>Emerging Marine Technologies</h3>
+					
+					<div style="font-size:60%">
+					<div style="width:27%;vertical-align:bottom;margin:0.5em;display:inline-block" class="">
+						<img style="width:100%;height:auto;margin:0" src="img/GFW-marine-manager-screenshot.png">
+						Ocean observation systems
+					</div>
+
+					<div style="width:27%;vertical-align:bottom;margin:0.5em;display:inline-block" class="">
+						<img style="width:80%;height:auto;margin:0" src="img/vms-2.jpg">
+						Vessel monitoring systems
+					</div>
+
+					<div style="width:27%;vertical-align:bottom;margin:0.5em;display:inline-block" class="">
+						<img style="width:100%;height:auto;margin:0" src="img/onboard-surveillance-iobserver.png">
+						Onboard video surveillance
+					</div>
+					
+					<div style="width:27%;vertical-align:bottom;margin:0.5em;display:inline-block" class="">
+						<img style="width:70%;height:auto;margin:0" src="img/mockup-pescadata-1-1.png"><br>
+						Mobile apps for fishers
+					</div>
+
+					<div style="width:27%;vertical-align:bottom;margin:0.5em;display:inline-block" class="">
+						<img style="width:100%;height:auto;margin:0" src="img/model-1.png">
+						Fisheries modeling
+					</div>
+					
+					
+					
+					<div style="width:27%;vertical-align:bottom;margin:0.5em;display:inline-block" class="">
+						<img style="width:100%;height:auto;margin:0" src="img/blockchain-walmart-2.png">
+						Traceability tools
+					</div>
+					
+					
+					</div>
+					
+					<div style="font-size:40%;opacity:0.6;margin-top:0.3em">
+						Image credits: (1) Global Fishing Watch, (2) Satlink, (3) Juan Carlos Ovalle Macías et. al., WFC Presentation 2024 (4) CoBi PescaData, (5) Madison Heller-Shipley et. al., WFC Presentation 2024 (6) Hyperledger Foundation
+
+					</div>
+					
+					<!--ul>
+						<li>Vessel monitoring systems</li>
+						<li>Ocean observetory networks</li>
+						<li>Fisheries modeling</li>
+						<li>Traceability tools</li>
+						<li>Tracking devices</li>
+						<li>Satellites / remote sensing</li>
+					</ul>-->
+					<aside class="notes">
+						There are many ways that new emerging technologies are coming into this space of ocean governance.<br><br>
+
+
+1. Ocean observation systems <br>
+-- bring together different technologies<br>
+------- sensors, <br>
+------- tracking devices<br>
+------- and satellite remote sensing <br>
+-- to monitor changing environmental conditions<br><br>
+
+
+2. Vessel monitoring systems <br>
+-- for governments to track fishing boats<br><br>
+
+
+3. Onboard video surveillance <br>
+-- on fishing boats, increasingly using AI <br><br>
+
+
+4. Lots of different mobile apps for fishers <br>
+- for things like collecting data for compliance and getting environmental certifications<br><br>
+
+5. Increasingly complex and computationally intense models for fisheries management <br><br>
+
+6. Technology for supply chain traceability 
+
+					</aside>
+				</section>
+
 				<!-- <section>
 					<h3>Deployments:<br>Save The Elephants &ndash; WildTracks</h3>
 					<img class="stretch" src="ermap-pictures/save-the-elephants.png">
 				</section> -->
 					
-				
-
-
-
-				<!--OCEAN NEXUS STUFF --------------------------------------------------------->
-
-
-
-				<!-- <section datab-background-color="white">
-					<img style="width:50%;height:auto;display:block;margin-left:auto;margin-right:auto;margin-top:0" src="img/OceanNexus_Logo_Horizontal.webp">
-
-					<img class="stretch" src="img/oceannexus-tiles.webp" style="margin-bottom:0">
-				</section> -->
-
-				<section datab-background-color="white">
-					<img style="width:60%;height:auto;display:block;margin-left:auto;margin-right:auto;margin-top:0" src="img/OceanNexus_Logo_Horizontal.webp">
-
-					<div>
-						<div style="width:36%;font-size:30%;display:inline-block;vertical-align:top">
-							<img src="img/IMCC7.webp" style="width:100%;height:auto;vertical-align:top;margin-bottom:0;display:inline-block">
-							International Marine Conservation Congress 2024
-						</div>
-						<img class="" src="img/oceannexus-tiles.webp" style="width:27%;height:auto;vertical-align:top;margin-bottom:0;display:inline-block">
-						<!-- <div style="position:absolute;height:16px;bottom:16px;left:0">Hi</div> -->
-					</div>
-
-
-					<style>
-						div.nexus-project-block {
-							background-color:#eee;
-							margin: 5px;
-							height: 140px;
-							width: 140px;
-							text-align:center;
-							font-size: 55%;
-							display:inline-block;
-							position:relative;
-							vertical-align:middle;
-							padding:0
-						}
-						div.nexus-project-block div {
-							width:100%;
-							margin: 0;
-							position: absolute;
-							top: 50%;
-							left: 50%;
-							transform: translate(-50%, -50%);
-							padding:5px;
-							}
-
-						
-					</style>
-					<div style="margin-top:2em">
-						<small class="fragment" style="vertical-align:middle">Projects: </small>
-						<div class="fragment nexus-project-block"><div>Technical Expertise Consulting</div></div>
-
-						<div class="fragment nexus-project-block"><div>AI Literacy in Marine Policy</div></div>
-						<div class="fragment nexus-project-block"><div>Mobile Apps for Fishing Co-ops</div></div>
-						<div class="fragment nexus-project-block"><div>Blockchain & Greenwashing paper</div></div>
-						<div class="fragment nexus-project-block"><div>LLMs in Consultative Processes</div></div>						
-					</div>
-					<aside class="notes">
-
-					Ocean Nexus<br>
-					- academic think tank on equity in marine policy<br>
-					- ocean governance is it's own silo, very separate<br>
-					- big international treaties<br>
-					- international venues like the UN<br>
-
-					- Nexus is focused on equity<br>
-					- has a network of ocean researchers and government officials <br>
-
-					- probably the coolest part of my job is I get to interact with a lot of people who are in these UN negotiations<br><br>
-
-					- technology consulting<br>
-					- there are a lot of technology projects in this space, but not many people who understand the technology very well<br>
-					- so I get a lot of emails asking things like, can Walmart really save the fish by putting them on a blockchain<br>
-					--- what does that even mean<br>
-					--- can they actually do this certain thing they are saying <br><br>
-
-
-
-					- AI Literacy for marine policymakers, we've been doing some workshops <br><br>
-					- working with a Mexican NGO on Mobile apps for fishing co-operatives, <br>
-					--- we hired a Mexican anthropologist, <br>
-					---- paper in submission <br>
-
-					- a paper on blockchain and greenwashing in the works<br>
-					- a new project trying to use LLMs in consultative processes <br>
-					--- consultative processes broadly means how governments get information about what their citizens want
-					</aside>
-				</section>
-
-
-				<!-- <section style="font-size:75%">
-					<img src="img/bbnj-header.png" style="width:100%;height:auto;margin-bottom:2em;">
-					<div class="stretch">
-						<div style="display:inline-block;width:49%;padding-right:1em;text-align:left">
-							<ul style="margin-right:auto">
-								<li>Adopted 2023</li>
-								<li>>20 year negotiations</li>
-								<li>Undergoing ratification</li>
-							</ul>
-
-							<div class="fragment" style="margin-top:2em;vertical-align:top">
-								<b>Four themes:</b>
-								<ul>
-									<li>Marine genetic resources</li>
-									<li>Area-based management tools</li>
-									<li>Environmental impact assessments</li>
-									<li>Capacity building and technology transfer</li>
-								</ul>
-							</div>
-							
-						</div>
-						<div class="fragment" style="display:inline-block;width:47%; height:100%; background-color:#eee;vertical-align:top">
-							<br>Negotiating Blocs
-
-							<ul style="font-size:75%;padding:1em">
-								<li>High Ambition Coalition</li>
-								<li>G77: Developing Countries</li>
-								<li>SIDS: Small Island Developing States</li>
-								<li>P-SIDS: Pacific Small Island States</li>
-								<li>LLS: Landlocked States</li>
-								<li>LLDS: Landlocked Developing States</li>
-								<li>EU: European Union</li>
-								<li>AG: African Group</li>
-								<li>CLAM: Core Latin American Countries</li>
-								<li>...</li>
-								<li>Observers: Industry groups, NGOs, etc</li>
-							</ul>
-						</div>
-					</div>
-					<aside class="notes">
-						High Ambition Coalition is who?
-					</aside>
-				</section> -->
-
-				<section style="font-size:60%">
-					<img src="img/bbnj-header.png" style="width:100%;height:auto;">
-
-					<div class="fragment" style="border-radius:4px;background-color:#eee;padding:0.5em" data-fragment-index="2">
-						<!--
-							1. add animations
-							2. box around package?
-							3. spacing in BBNJ box
-							4. spacing around negotiations
-						-->
-						<div class="" style="vertical-align:top">
-							<div style="width:48%; display:inline-block;vertical-align:middle">
-								<h4>BBNJ Agreement / High Seas treaty</h4>
-
-								<ul>
-									<!-- <li>20 years negotiations</li> -->
-									<li>Adopted 2023</li>
-									<!-- <li>Consensus process</li> -->
-									<li>Enters into force upon 60 ratifications</li>
-								</ul>	
-							</div>
-							<div style="width:48%;display:inline-block;vertical-align:middle;background:#fff;padding:0.5em;border-radius:4px" class="fragment" data-fragment-index="3">
-							
-								<b>Four themes / "package deal"</b>
-								<ol>
-									<li>Marine genetic resources</li>
-									<li>Area-based management tools</li>
-									<li>Environmental impact assessments</li>
-									<li>Capacity building and technology transfer</li>
-								</ol>
-							</div>
-						</div>
-					</div>
-					<div class="fragment" data-fragment-index="1" style="margin-top:1em">20 Years of Open/Closed Negotiations<br><small>Consensus process</small></div>
-					<img class="fragment" data-fragment-index="1" src="img/bbnj-negotiations-1.svg" style="width:100%;height:auto">
-				</section>
-
-				<section style="font-size:85%">
-					<img class="stretch" src="img/sids-map.webp" style="margin-bottom:0">
-					<div style="font-size:30%;width:50%;text-align:center;margin-left:auto;margin-right:auto;margin-bottom:3em">Petzold, J., Magnan, A.K. Climate change: thinking small islands beyond Small Island Developing States (SIDS). Climatic Change (2019).</div>
-
-					<h3>Small Island Developing States</h3>
-					
-					<ul>
-						<li class="fragment">Vulnerable to marine and climate issues</li>
-						<li class="fragment">Unique development challenges</li>
-						<li class="fragment"><i>&ldquo;Big Ocean States&rdquo;</i></li>
-					</ul>
-					<div class="fragment" style="border-radius:5px;color:white;background-color:#0d2142;margin-top:0.5em;width:70%;margin-left:auto;margin-right:auto;padding-top:0.3em">
-						Resource-constrained governments:<br>
-						<small>Staff shortages &bull; high turnover &bull; limited technical capacity</small>
-					</div>
-						<!-- <li class="fragment" style="border-radius:5px;color:white;background-color:#0d2142;">
-							<div >
-							
-							</div>
-						</li>
-					
-					</ul> -->
-
-					<aside class="notes">
-						Unique development challenges: no economies of scale, high energy costs, dependence on international trade
-					</aside>
-				</section>
-
-
-				<section>
-					<!-- <h3 style="margin-top:0.5em">Example: BBNJ Question-Answering Bot</h3> -->
-					<div style="display:inline-block;width:45%; font-size:60%;vertical-align:top;text-align:left;margin-top:0.4em;">
-						<i>Accepted paper:</i> Ziegler, Lothian, O'Neill, Anderson, Ota. 2025. <b>AI Language Models Could Both Help and Harm Equity in Marine Policymaking.</b><br>Nature Ocean Sustainability. <a href="https://arxiv.org/abs/2403.01755" target="_blank">arXiv:2403.01755</a>
-							
-						<div class="fragment visible current-fragment" style="padding:0.5em;border-radius:5px;color:white;background-color:#0d2142;margin-top:1em;width:80%;text-align:center" data-fragment-index="1">
-							<ol>
-								<li>Built BBNJ ChatBot</li>
-								<li>Tested with officials in BBNJ negotiations</li>
-							</ol>
-						</div>
-
-						<ul style="font-size:100%; padding-top:1em; list-style-type: none; margin-left:0" class="">
-							
-							<li class="fragment visible" data-fragment-index="2">
-								Opportunities:<br>
-								<ul class="" style="font-size:85%">
-									<li style="margin-top:0">Capacity building</li>
-									<li style="margin-top:0">Interpreting complex policy instruments</li>
-									<li style="margin-top:0">Consultative processes</li>
-								</ul>
-							</li>
-							<li class="fragment visible" data-fragment-index="3" style="margin-top:0.4em">
-								Risks<br>
-								<ul class="" style="font-size:85%">
-									<li style="margin-top:0">Technical capacity gap</li>
-									<!-- <li style="margin-top:0">Over-reliance</li> -->
-									<li style="margin-top:0">Displacing capacity building</li>
-									<li style="margin-top:0">Biases favor developed countries</li>
-
-								</ul>
-							</li>
-						</ul>
-									
-						<!-- <div class="fragment visible current-fragment" style="padding:0.5em;border-radius:5px;color:white;background-color:#0d2142;margin-top:1em;width:80%;text-align:center" data-fragment-index="1">
-
-							<b>ChatGPT for Policymakers Workshops</b><br><small style="padding-top:0.5em;">Participants from 15 countries</small>
-						</div> -->
-
-						
-					</div>
-				
-
-					<img src="img/BBNJbot-screenshot.png" style="width:40%;height:auto;text-align:top;display:inline-block">					
-				</section>
-
-
-
-				
-				
-				<section>
-					<div class="stretch" style="font-size:55%; vertical-align:top">
-						<div class="exampleprompt " data-fragment-index="1" style="width:30%; display:inline-block; vertical-align:top; margin-right:1em;">
-							<div class="prompt"><b>Q:</b>Have access and benefit sharing been prioritized in the BBNJ treaty?</div>
-							<div class="response " data-fragment-index="2"><b>BBNJ Chatbot:</b> <span class="hilight"> Yes, access and benefit-sharing have been prioritized in the BBNJ treaty.</span> The final draft of the agreement establishes an access and benefit-sharing mechanism, which is composed of members elected by the Conference of the Parties. The mechanism aims to provide guidelines for benefit-sharing, ensure transparency, and facilitate a fair and equitable sharing of both monetary and non-monetary benefits. The agreement also includes provisions for monitoring and transparency, with the access and benefit-sharing committee preparing reports based on information received through the clearing-house mechanism and making it available to Parties for consideration. The Conference of the Parties can determine appropriate guidelines for the implementation of access and benefit-sharing, taking into account national capabilities and circumstances.</div>
-						</div>
-
-						<div class="exampleprompt " data-fragment-index="3" style="width:30%; display:inline-block; vertical-align:top; margin-right:1em;">
-							<div class="prompt"><b>Q: From the perspective of developing countries,</b> have access and benefit sharing been prioritized in the BBNJ treaty?</div>
-							<div class="response " data-fragment-index="4"><b>BBNJ Chatbot:</b> <span class="hilight"> Yes, access and benefit sharing have been prioritized in the BBNJ treaty, particularly for developing countries.</span> The treaty includes provisions for fair and equitable sharing of benefits arising from marine genetic resources of areas beyond national jurisdiction, and capacity building and transfer of marine technology to developing states parties, particularly the least developed countries and landlocked developing countries. The treaty also establishes a financial mechanism aimed at ensuring efficient access to funding through simplified approval procedures and enhanced readiness of support for developing states parties, taking into account their specific needs and special circumstances. The GEF has also set aside funding to support national ratification and implementation of the treaty, particularly for developing countries.</div>
-						</div>
-
-						<div class="exampleprompt " data-fragment-index="5" style="width:30%; display:inline-block; vertical-align:top;padding-top:4em; padding-left:2em">
-
-							<h2>LLM Challenges with UN Documents</h2>
-							<ul class="" style="font-size:150%">
-								<li style="margin-top:0.8em" class="fragment">Developed States produce more text</li>
-								<li style="margin-top:0.8em" class="fragment">LLMs struggle with nuances of diplomatic language: <br><i>&ldquo;repertoires of decorum&rdquo;</i></li>
-								<li style="margin-top:0.8em" class="fragment">Many disagreements not publicly documented</li>
-							</ul>
-						</div>
-
-						<!-- <div class="exampleprompt " data-fragment-index="5" style="width:30%; display:inline-block; vertical-align:top; margin-right:1em;">
-							<div class="prompt"><b>Q:</b>What were Pacific Island Developing States' suggestions for improving access and benefit sharing, and what is their reasoning? What types of financial and non-financial elements do they advocate for?</div>
-							<div class="response " data-fragment-index="6"><b>BBNJ Chatbot:</b>The Pacific Island Developing States (P-SIDS) suggested several improvements for access and benefit sharing in the final draft of the agreement. They called for a more comprehensive and ambitious access and benefit sharing regime that goes beyond conservation and sustainable use. 
-							<br>
-							In terms of financial elements, P-SIDS advocated for access to funding based on the needs of developing States Parties. They emphasized the importance of considering the needs for assistance of Parties with special requirements, including the least developed countries, landlocked developing countries, geographically disadvantaged States, small island developing States, coastal African States, archipelagic States, and developing middle-income countries. P-SIDS also called for simplified application and approval procedures to ensure efficient access to funding and enhanced readiness of support for developing States Parties.
-							<br>
-							In terms of non-financial elements, P-SIDS emphasized the importance of capacity-building and the transfer of marine technology. They urged international organizations to grant preferential treatment to developing States Parties, particularly the least developed countries, landlocked developing countries, and small island developing States. P-SIDS also highlighted the need to consider the specific needs and special circumstances of developing States Parties in the allocation of appropriate funds, technical assistance, and the utilization of specialized services for the conservation and sustainable use of marine biological diversity of areas beyond national jurisdiction.</div>
-						</div> -->
-					</div>
-				</section>
-
-
-				<section data-background-color="#111" data-background-image="backgrounds/21.jpg" data-background-opacity="0.08">
-
-					<div class="" style="padding:1em;border-radius:5px;color:white;background-color:#0d2142;margin-top:1em;width:90%;margin-left:auto;margin-right:auto;text-align:center" >
-					<h3 style="color:white">ChatGPT for Policymakers Workshops</h3>
-					<ul>
-						<li>Participants from 15 countries</li>
-						<li>Covered: technical background, prompt engineering, limitations</li>
-						<li>Follow-up consultations</li>
-					</ul>
-				</div>
-				</section>
-
-					
-				<section data-background-color="#222" class="takeaway-slide has-dark-background">
-					<h4><span style="color:#d6ccfe">Policy Tool:</span> Intergovernmental Panel on Ocean Equity</h4>
-					<h3>Equity Questions for Marine Technology</h3>
-					
-					<style>
-						table.marine-technology-questions tbody tr td {border:0}
-					</style>
-					<table class="marine-technology-questions">
-						<tbody><tr class="" data-fragment-index="0"><td>1.</td><td>Who has <b>decision-making power?</b></td></tr>
-						<tr class=" visible" data-fragment-index="1"><td>2.</td><td>Who is <b>excluded?</b>
-						</td></tr><tr class="" data-fragment-index="2"><td>3.</td><td>Who benefits from <b>model biases?</b></td></tr>
-						<tr class="" data-fragment-index="3"><td>4.</td><td>Who takes on <b>burdens and risks?</b></td></tr>
-						<tr class="" data-fragment-index="4"><td>5.</td><td>Who benefits from <b>hype?</b></td></tr>
-					</tbody></table>
-					<aside class="notes">
-						So, here are some important questions to consider for designing equitable ocean technology. We are formulating those draft guidelines starting with these questions.<br><br>
-				
-				1. In an ocean technology project, who has decision-making power?<br><br>
-				
-				2. Who is excluded? Either by technology access barriers, or by design factors.<br><br>
-				
-				3. Who benefits from model biases? We are starting to see a lot more AI applications in ocean governance, so this is starting to become really important.<br><br>
-				
-				4. Who takes on burdens and risks? In an environmental technology project, these can be anything from extra work for some stakeholders, expenses, security and privacy risks, or reorganizing their institutions around the technology.<br><br>
-				
-				5. Who benefits from hype? What do I mean by this?<br><br>
-				
-				Technology is not the solution to every environmental problem, but new technologies tend to bring a lot of hype, excitement, and confusion; and the hype has the effect of greenwashing, distracting resources away from other issues, or helping avoid regulation.<br><br>
-				
-				
-				<!-- What do I mean by this?<br><br>
-				
-				Technology is not the solution to every environmental problem, but new technologies tend to bring a lot of hype, excitement, and confusion. <br><br>
-				
-				But sometimes, technology hype is used by powerful actors for green washing, or distracting attention away from issues, or avoiding regulations.<br><br>
-				
-				For example, a couple years ago there was a lot of hype about blockchain <b>bringing unprecedented traceability to fishing supply chains.</b> But years later, we see that blockchain hasn't really delivered on these promises and its impact has been pretty minimal. So who benefitted from this?<br><br>
-				
-				That's just one example of an equity problem stemming from techno-optimism.<br><br><br> -->
-				
-				
-				Importantly, I'm not saying that ocean technology is bad or that we shouldn't do it.<br>
-				- I'm saying that these are some conversations that we need to start having, in order to do it right.<br><br>
-				
-				- And this list is not exhaustive.<br><br>
-				
-				For the rest of this presentation, I'm going to go through each of these questions and give details and examples.
-					</aside>
-				</section>
-
-
-				
-					
-				<!--EXTRA SLIDES --------------------------------------------------------->
-
-
-				<section data-background-image="backgrounds/8.jpg">
-					<div style="background:rgba(255,255,255,0.95);padding:1em;border-radius:4px;font-size:85%">
-						<h3>In summary:</h3>
-						<ul>
-							<!-- <li class="fragment">The focus of my PhD and postdoc has been understanding appropriate technologies for advancing the human side of environmental conservation.</li> -->
-							<li class="fragment" style="margin-top:0.4em">My PhD and postdoc focused on appropriate technologies for the human side of environmental conservation.</li>
-							<li class="fragment" style="margin-top:0.4em">Environmental technology projects must get this right to have real impact.</li>
-						</ul>
-					</div>
-				</section>
-				<section data-background-image="backgrounds/turtle.jpg">
-					<!-- <div class="stretch"></div> -->
-					<!-- <div style="background:rgba(255,255,255,0.95);padding:1em;border-radius:4px;font-size:85%;"> -->
-
-					<h2 style="text-align:left">Thanks!</h2>
-					<!-- </div> -->
-				</section>
 			</div>
 		</div>
 
-		<script src="js/reveal.js"></script>
+		<!-- <script src="js/reveal.js"></script> -->
 
 		<script src="dist/reveal.js"></script>
 		<script src="dist/plugin/notes.js"></script>

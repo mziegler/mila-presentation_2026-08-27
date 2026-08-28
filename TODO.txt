@@ -1,0 +1,75 @@
+30 slides
+
+Takeaways: 
+- I do full stack, integrating social/technical/environmental factors
+
+
+
+Slides: 30ish total
+
+1. Title slide: Integrating technical, social, and environmental factors in conservation technology
+- find a good Mothbox picture?
+- get AI for help with title
+- add ACCA or Manu logo
+--- I want to emphasize that I am good at integrating all three of these; there is unique benefit to being versed/skilled in all three areas
+
+2. Start with baboon slide from Ol Pejeta
+-- add: "conservation problems are people problems!"
+
+3. Human dimensions survey slide
+-- switch to gray background?
+
+4. Roadmap: my career, completing the loop, integrating all these factors
+- social, environmental, technical factors
+1. technology development
+2. Implementation: Ol Pejeta
+3. Environmental governance and policy: Ocean Nexus
+4. Most recent: Mothbox Monitoring program at Manu
+
+
+Software development / technology
+- I did all the things; product development; software development
+5. Web apps: Antmaps.org, MetaSRA, Pliades, GADGET, Menstrupedia, How to Be A Monkey
+6. Field-deployable technologies: Lomas Barbudal, rhino-tracking devices, Digital Green mobile apps
+6. Lake modelling (do I already have any slides like this, showing all the different technologies?)
+7. Digital green
+
+
+8. Sociotechnical systems research: (does it make sense to call it this? We are kinda implementing stuff in the section before)
+-- namedrop ICTD lab, explain what ICTD is
+9.
+10.
+11.
+12.
+13.
+14. Last slide listing other papers
+(I have too many slides here, condense them down, though I like to talk about anti-poaching results)
+
+
+15. Policy side:
+-- emphasize: working directly with policymakers, consulting on different technology initiatives, to figure out how to use these in marine policy (emerging technologies slide?)
+16. Example projects from Ocean Nexus
+17. Explain: working with groups like Small Island Developing States
+17. Paper on AI Literacy
+18. LLM Bias
+19. ChatGPT for policymakers workshops
+20. Pescadata paper?
+21. Equity considerations silde? Name drop whatever policy instrument that is?
+-- spicy slide?
+
+Manu
+21. Signpost
+22. Goal: we are setting up long-term restoration monitoring
+23. Photos
+24. Map, Mothbox modifications
+25. Data
+26. Livestream
+27. Next steps
+27. Problems: How do we compensate for blurrier pictures over time, with cleaning schedule?
+
+
+
+
+28. Signpost slide
+
+29. Thank you slide
